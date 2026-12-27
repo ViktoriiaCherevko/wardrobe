@@ -1129,6 +1129,28 @@
     "Sporty",
     "Casual"
    ]
+  },
+  "060": {
+   "name": "Baya clogs",
+   "brand": "Crocs",
+   "cat": "Shoes",
+   "type": "Clogs",
+   "color": "White",
+   "shade": "white",
+   "size": "",
+   "details": "Ventilation holes, cut-out logo on the side, pivoting heel strap",
+   "note": "",
+   "link": "https://www.crocs.ca/p/baya-clog/10126.html?cid=100",
+   "id": "060",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall"
+   ],
+   "style": [
+    "Casual"
+   ]
   }
  }
 }
