@@ -548,6 +548,29 @@
     "Romantic",
     "Dressy"
    ]
+  },
+  "016": {
+   "name": "Ribbed cardigan with lace sleeves",
+   "brand": "H&M",
+   "cat": "Tops",
+   "type": "Cardigan",
+   "color": "Cream",
+   "shade": "cream",
+   "size": "",
+   "details": "Round neck, full-length button fastening, flared sleeves with lace inserts",
+   "note": "You also have it in black: No. 015",
+   "link": "https://www2.hm.com/en_ca/productpage.1385300001.html",
+   "id": "016",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Romantic",
+    "Dressy"
+   ]
   }
  }
 }
