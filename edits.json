@@ -742,6 +742,30 @@
     "Casual",
     "Romantic"
    ]
+  },
+  "050": {
+   "name": "Long-sleeve V-neck bodysuit",
+   "brand": "H&M",
+   "cat": "Tops",
+   "type": "Bodysuit",
+   "color": "White",
+   "shade": "off-white",
+   "size": "",
+   "details": "Deep V-neck, long sleeves",
+   "note": "",
+   "link": "https://www2.hm.com/en_asia1/productpage.1089775020.html",
+   "id": "050",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Minimal"
+   ]
   }
  }
 }
