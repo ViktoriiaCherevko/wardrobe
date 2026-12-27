@@ -954,6 +954,44 @@
     "Office",
     "Minimal"
    ]
+  },
+  "018": {
+   "name": "Barrel pants",
+   "brand": "Uniqlo",
+   "cat": "Bottoms",
+   "type": "Trousers",
+   "color": "Cream",
+   "shade": "off-white",
+   "size": "",
+   "details": "High rise, belt loops, side pockets",
+   "note": "",
+   "link": "https://www.uniqlo.com/ca/en/products/E484875-000/00?colorDisplayCode=01&sizeDisplayCode=004",
+   "id": "018",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Casual",
+    "Minimal"
+   ],
+   "img": "018-tile-my64ova7.jpg",
+   "cut": "018-cut-my64owd0.webp",
+   "cw": 516,
+   "ch": 686,
+   "hex": "#EDE4D1",
+   "nophoto": false,
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "018-photo-my64ox5o.jpg",
+     "w": 706,
+     "h": 944
+    }
+   ]
   }
  }
 }
