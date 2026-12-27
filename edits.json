@@ -808,6 +808,29 @@
    "style": [
     "Dressy"
    ]
+  },
+  "055": {
+   "name": "Cropped zip hoodie",
+   "brand": "TNA (Aritzia)",
+   "cat": "Tops",
+   "type": "Hoodie",
+   "color": "White",
+   "shade": "white",
+   "size": "",
+   "details": "Drawstring hood, zip, kangaroo pockets, wide ribbed hem",
+   "note": "",
+   "link": "https://www.aritzia.com/en/product/cozy-sweatfleece-boyfriend-boxy-zip-hoodie/102324-1275.html?color=1275",
+   "id": "055",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Sporty",
+    "Casual"
+   ]
   }
  }
 }
