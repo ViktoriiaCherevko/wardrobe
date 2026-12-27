@@ -202,6 +202,35 @@
    "hex": "#FBFAF7",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M02": {
+   "name": "crocs",
+   "brand": "crocs",
+   "cat": "Shoes",
+   "type": "crocs",
+   "color": "White",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "id": "M02",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-27",
+   "img": "M02-tile-my62d76o.jpg",
+   "cut": "M02-cut-my62d8an.webp",
+   "cw": 653,
+   "ch": 636,
+   "hex": "#FBFAF7",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
