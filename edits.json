@@ -156,6 +156,40 @@
    "photo": "img/y05.jpg",
    "title": "Lace blouse and black jeans",
    "when": "How you wear it"
+  },
+  "Umy62dvz3": {
+   "id": "Umy62dvz3",
+   "when": "",
+   "title": "Collared cardigan, Pleated wide-leg trousers, Cropped T-shirt",
+   "note": "",
+   "custom": true,
+   "added": "2026-12-27",
+   "items": [
+    {
+     "id": "003",
+     "slot": "top",
+     "cx": 390,
+     "cy": 400,
+     "fw": 457,
+     "z": 3
+    },
+    {
+     "id": "017",
+     "slot": "bottom",
+     "cx": 540,
+     "cy": 1110,
+     "fw": 387,
+     "z": 1
+    },
+    {
+     "id": "027",
+     "slot": "layer",
+     "cx": 874,
+     "cy": 370,
+     "fw": 600,
+     "z": 2
+    }
+   ]
   }
  },
  "items": {
