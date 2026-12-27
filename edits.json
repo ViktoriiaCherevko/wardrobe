@@ -338,6 +338,28 @@
     "Basics",
     "Minimal"
    ]
+  },
+  "004": {
+   "name": "Knit polo with contrast trim",
+   "brand": "Cher'17",
+   "cat": "Tops",
+   "type": "Polo",
+   "color": "Beige",
+   "shade": "beige with black trim",
+   "size": "",
+   "details": "V-neck with a turn-down collar, short sleeves, black trim on the collar and sleeves, embroidered logo",
+   "note": "",
+   "link": "https://cher17.com/product/polo-z-kontrasnimi-vstavkami-chornij",
+   "id": "004",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer"
+   ],
+   "style": [
+    "Preppy",
+    "Casual"
+   ]
   }
  }
 }
