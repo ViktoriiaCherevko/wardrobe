@@ -595,6 +595,31 @@
     "Casual",
     "Minimal"
    ]
+  },
+  "027": {
+   "name": "Cropped T-shirt",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "T-shirt",
+   "color": "White",
+   "shade": "white",
+   "size": "",
+   "details": "Round neck, short sleeves",
+   "note": "",
+   "link": "https://www.zara.com/ca/en/short-sleeve-crop-top-p02335299.html?v1=545422452",
+   "id": "027",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Casual",
+    "Minimal"
+   ]
   }
  }
 }
