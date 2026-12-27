@@ -1253,6 +1253,37 @@
    "style": [
     "Romantic"
    ]
+  },
+  "002": {
+   "name": "Long-sleeve lace bodysuit",
+   "brand": "Cher'17",
+   "cat": "Tops",
+   "type": "Bodysuit",
+   "color": "Black",
+   "shade": "black",
+   "size": "",
+   "details": "Round neck, long sleeves",
+   "note": "Semi-sheer: needs a matching top or bra underneath",
+   "link": "",
+   "id": "002",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Dressy",
+    "Romantic"
+   ],
+   "img": "002-tile-my65lxt0.jpg",
+   "cut": "002-cut-my65lz7i.webp",
+   "cw": 429,
+   "ch": 595,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
