@@ -924,6 +924,29 @@
     "Sporty",
     "Casual"
    ]
+  },
+  "017": {
+   "name": "Pleated wide-leg trousers",
+   "brand": "Banana Republic",
+   "cat": "Bottoms",
+   "type": "Trousers",
+   "color": "Light blue",
+   "shade": "dusty blue",
+   "size": "",
+   "details": "Pleats at the waist, belt loops, flap pocket with a button, pressed creases",
+   "note": "",
+   "link": "",
+   "id": "017",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall"
+   ],
+   "style": [
+    "Office",
+    "Minimal"
+   ]
   }
  }
 }
