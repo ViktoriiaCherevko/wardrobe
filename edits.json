@@ -992,6 +992,30 @@
      "h": 944
     }
    ]
+  },
+  "034": {
+   "name": "High-rise wide-leg jeans",
+   "brand": "H&M",
+   "cat": "Bottoms",
+   "type": "Jeans",
+   "color": "Black",
+   "shade": "washed black",
+   "size": "",
+   "details": "Five pockets, copper rivets, zip and button fastening",
+   "note": "Second pair of black jeans; the first, Bershka, is No. 014",
+   "link": "https://www2.hm.com/en_ca/productpage.1222670063.html",
+   "id": "034",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Casual"
+   ]
   }
  }
 }
