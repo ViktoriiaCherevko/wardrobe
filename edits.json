@@ -855,6 +855,29 @@
     "Basics",
     "Minimal"
    ]
+  },
+  "012": {
+   "name": "Straight-leg sweatpants",
+   "brand": "Jordan",
+   "cat": "Bottoms",
+   "type": "Sweatpants",
+   "color": "Light blue",
+   "shade": "pale grey-blue",
+   "size": "",
+   "details": "Elastic waist with drawcord, slit pockets, open hem without cuffs, small logo on the thigh",
+   "note": "",
+   "link": "https://www.snipes.com/en-eu/p/jordan-brooklyn-oversized-open-hem-pants-blue-94780",
+   "id": "012",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Sporty",
+    "Casual"
+   ]
   }
  }
 }
