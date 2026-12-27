@@ -190,6 +190,64 @@
      "z": 2
     }
    ]
+  },
+  "Umy65vrmz": {
+   "id": "Umy65vrmz",
+   "when": "",
+   "title": "Long-sleeve lace bodysuit, High-rise wide-leg jeans, Chain loafers",
+   "note": "",
+   "custom": true,
+   "added": "2026-12-27",
+   "items": [
+    {
+     "id": "002",
+     "slot": "top",
+     "cx": 370,
+     "cy": 412,
+     "fw": 418,
+     "z": 3
+    },
+    {
+     "id": "014",
+     "slot": "bottom",
+     "cx": 613,
+     "cy": 1074,
+     "fw": 556,
+     "z": 1
+    },
+    {
+     "id": "024",
+     "slot": "shoes",
+     "cx": 210,
+     "cy": 1123,
+     "fw": 330,
+     "z": 4
+    },
+    {
+     "id": "059",
+     "slot": "bag",
+     "cx": 1016,
+     "cy": 818,
+     "fw": 300,
+     "z": 4
+    },
+    {
+     "id": "037",
+     "slot": "acc2",
+     "cx": 1075,
+     "cy": 1060,
+     "fw": 170,
+     "z": 5
+    },
+    {
+     "id": "003",
+     "slot": "layer",
+     "cx": 953,
+     "cy": 369,
+     "fw": 504,
+     "z": 2
+    }
+   ]
   }
  },
  "items": {
