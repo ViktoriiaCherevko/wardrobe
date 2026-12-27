@@ -1038,6 +1038,27 @@
     "Minimal",
     "Dressy"
    ]
+  },
+  "052": {
+   "name": "Corset mini dress",
+   "brand": "Oak + Fort",
+   "cat": "Dresses",
+   "type": "Dress",
+   "color": "White",
+   "shade": "white",
+   "size": "",
+   "details": "Thin straps, gathered bust with a bow, dropped waist, double-layer skirt",
+   "note": "",
+   "link": "https://oakandfort.ca/products/mini-corset-dress-with-rouched-bust-and-smocked-back-dr-12566-w",
+   "id": "052",
+   "ask": "",
+   "season": [
+    "Summer"
+   ],
+   "style": [
+    "Romantic",
+    "Dressy"
+   ]
   }
  }
 }
