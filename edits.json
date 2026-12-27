@@ -1620,6 +1620,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M05": {
+   "name": "UGG tazz",
+   "brand": "UGG",
+   "cat": "Shoes",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.brownsshoes.com/products/ugg-tazz-ii-sand-women?utm_source=google&utm_medium=cpc&gad_source=1&gad_campaignid=23046181344&gbraid=0AAAAADifod-Urv1VF3DMG7SQIw7fAX5Vh&gclid=Cj0KCQiAi8PZBhDKARIsAMAwa60tGjlzRcnhR70TB7buR_cerYS70WzdUmUc0TIwBmXrpfYyH8LRo0saAtgoEALw_wcB&_su_rec=W1gZqLBgRWUgoymAT3ieaaZhoKflqpHQeIkSWlJtbP46cjofq1TQsEVagRABdB956LiVAn-zyH9HC_gD48OCxCd99eaqOgU5inwP83Hgs4guYIGOO7PG4puZ3yMdH5ckB8-Joq9NwEANScbu4vkIN5fZDKg-aNRWTvIZLAJzxDx2wI23R_AdrY3_hYLxcKzY7UyjjrsfAxLje-hdQp1VYrDyy5-ASEf5zgYYJrtBC5-gg1cUYTpmqy6DTRZciVK6GPyQ_nWwp1a_A465FB8PgGTANxZwZK8mtLKWg68fv5pzspAjmcmkilkCPua_vq",
+   "id": "M05",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-27",
+   "img": "M05-tile-my67f7sv.jpg",
+   "cut": "M05-cut-my67f98e.png",
+   "cw": 528,
+   "ch": 252,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
