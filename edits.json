@@ -878,6 +878,29 @@
     "Sporty",
     "Casual"
    ]
+  },
+  "013": {
+   "name": "Wide-leg sweatpants with pleats",
+   "brand": "Bershka",
+   "cat": "Bottoms",
+   "type": "Sweatpants",
+   "color": "Grey",
+   "shade": "grey marl",
+   "size": "M",
+   "details": "High elastic waist with drawcord, pleats at the waist, pockets, toggle-adjustable hem",
+   "note": "",
+   "link": "https://www.bershka.com/br/en/barrel-leg-joggers-c0p252948779.html?colorId=812",
+   "id": "013",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Sporty",
+    "Casual"
+   ]
   }
  }
 }
