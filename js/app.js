@@ -19,6 +19,7 @@ const SLOTS = { bottom: [540, 1110, 620, 960, 1], dress: [500, 820, 660, 1280, 1
 const PART_ORDER = ["dress", "top", "layer", "bottom", "shoes", "bag", "acc", "acc2"];
 const CAT_SLOT = { "Bottoms": "bottom", "Dresses": "dress", "Shoes": "shoes", "Bags": "bag", "Accessories": "acc2", "Outerwear": "layer" };
 const TEXT = ["name", "brand", "type", "shade", "print", "fabric", "fit", "details", "layer", "size", "ref", "note", "ask", "photo", "link"];
+const MAX_MORE = 8;   // photos an item can have besides the main one
 const LENS = "https://lens.google.com/uploadbyurl?url=";   // Google's image search for a photo that is public on the web
 const STATUS = {
   view: "View only. Connect GitHub on this device to add and edit.",
@@ -55,6 +56,17 @@ function thumbSrc(it) { return it.img ? uploaded(it.img) : "img/" + it.id + "s.j
 function cutSrc(it) { return it.cut ? uploaded(it.cut) : "cut/" + it.id + ".webp"; }
 function shot(lk) { return lk.pid ? uploaded(lk.pid) : (lk.photo || ""); }
 function publicPhoto(it) { return it.img ? gh.fileUrl(it.img) : new URL("img/" + it.id + ".jpg", location.href).href; }   // an address Google can open
+
+// Every photo of an item, the main one first: where to show it from, an address Google can open, and a caption.
+function photosOf(it) {
+  if (it.nophoto) return [];
+  const list = [{ src: tileSrc(it), open: publicPhoto(it), cap: it.photo || "" }];
+  (it.more || []).forEach((m) => {
+    if (m.f) list.push({ src: uploaded(m.f), open: gh.fileUrl(m.f), cap: m.cap || "Your photo" });
+    else if (m.src) list.push({ src: m.src, open: new URL(m.src, location.href).href, cap: m.cap || "" });
+  });
+  return list;
+}
 
 // A shop link as typed: "" when empty, a full http(s) address when valid, null when it is not a web address.
 function cleanLink(v) {
@@ -190,6 +202,12 @@ function card(it) {
     ph.appendChild(img);
   }
   if (it.ask) ph.appendChild(el("span", "flag", "to confirm"));
+  const shots = photosOf(it).length;
+  if (shots > 1) {   // small dots: this item has several photos
+    const pips = el("span", "pips");
+    for (let i = 0; i < Math.min(shots, 5); i++) pips.appendChild(el("i"));
+    ph.appendChild(pips);
+  }
   const meta = el("span", "meta");
   meta.appendChild(el("span", null, no(it)));
   meta.appendChild(el("span", "br", it.brand));
@@ -257,9 +275,7 @@ function openItem(id) {
   if (link) { $("d-link").href = link; $("d-link").textContent = "Shop page: " + new URL(link).hostname.replace(/^www\./, "") + " ↗"; }
   askFind(false);
   $("d-find-open").hidden = !!it.nophoto;
-  const img = $("d-img");
-  img.hidden = !!it.nophoto;
-  if (it.nophoto) img.removeAttribute("src"); else { img.src = tileSrc(it); img.alt = it.name + ", " + it.shade; }
+  drawSlides(it);
   const dl = $("d-dl");
   dl.replaceChildren();
   [["Category", [it.cat, it.type].filter(Boolean).join(" · ")], ["Colour", it.shade || it.color], ["Pattern", it.print], ["Fabric, by eye", it.fabric], ["Fit", it.fit], ["Details", it.details],
@@ -273,24 +289,54 @@ function openItem(id) {
   const ask = $("d-ask");
   ask.hidden = !it.ask;
   if (it.ask) ask.replaceChildren(el("b", null, "To confirm"), document.createTextNode(it.ask));
-  $("d-cap").textContent = it.nophoto ? "No photo yet" : (it.photo || "");
-  const more = $("d-more");
-  more.replaceChildren();
-  (it.more || []).forEach((m) => {
-    const f = el("figure", "fig"), im = new Image();
-    im.src = m.src; im.alt = it.name + ", " + String(m.cap).toLowerCase(); im.loading = "lazy"; im.decoding = "async";
-    if (m.w && m.h) { im.width = m.w; im.height = m.h; }
-    f.appendChild(im); f.appendChild(el("figcaption", null, m.cap)); more.appendChild(f);
-  });
   const i = shown.map((x) => x.id).indexOf(id);
   $("d-prev").disabled = i <= 0;
   $("d-next").disabled = i < 0 || i >= shown.length - 1;
   showDialog($("dlg"));
+  $("d-slides").scrollLeft = 0;
+}
+
+/* ---------- photo slider in the item card ---------- */
+let slides = [], slide = 0;
+function drawSlides(it) {
+  const box = $("d-slides"), dots = $("d-dots");
+  slides = photosOf(it); slide = 0;
+  box.replaceChildren(); dots.replaceChildren();
+  slides.forEach((p, i) => {
+    const im = new Image();
+    im.src = p.src; im.alt = it.name + (i ? ", photo " + (i + 1) : ", " + it.shade); im.decoding = "async"; im.draggable = false;
+    if (i) im.loading = "lazy";
+    box.appendChild(im);
+    const d = el("button", "dot");
+    d.type = "button"; d.setAttribute("aria-label", "Photo " + (i + 1));
+    d.addEventListener("click", () => goSlide(i));
+    dots.appendChild(d);
+  });
+  box.hidden = !slides.length; box.scrollLeft = 0;
+  const many = slides.length > 1;
+  dots.hidden = !many; $("d-sprev").hidden = !many; $("d-snext").hidden = !many;
+  markSlide();
+}
+function markSlide() {
+  const n = slides.length, p = slides[slide];
+  Array.prototype.forEach.call($("d-dots").children, (d, i) => d.setAttribute("aria-current", String(i === slide)));
+  $("d-sprev").disabled = slide <= 0;
+  $("d-snext").disabled = slide >= n - 1;
+  $("d-cap").textContent = n ? [n > 1 ? (slide + 1) + " / " + n : "", p.cap].filter(Boolean).join(" · ") : "No photo yet";
+}
+function goSlide(i) {
+  const box = $("d-slides"), calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  i = Math.max(0, Math.min(slides.length - 1, i));
+  box.scrollTo({ left: i * box.clientWidth, behavior: calm ? "auto" : "smooth" });
+}
+function watchSlide() {   // swiping moves the strip; this follows which photo is in view
+  const box = $("d-slides"), i = Math.round(box.scrollLeft / Math.max(1, box.clientWidth));
+  if (i !== slide && slides[i]) { slide = i; askFind(false); markSlide(); }
 }
 function step(d) { const i = shown.map((x) => x.id).indexOf(state.open) + d; if (i >= 0 && i < shown.length) openItem(shown[i].id); }
 function askFind(show) {   // the small "find this item online?" window on the photo
-  const it = byId[state.open], on = !!show && !!it && !it.nophoto;
-  if (on) $("f-yes").href = LENS + encodeURIComponent(publicPhoto(it));
+  const on = !!show && !!byId[state.open] && !!slides[slide];
+  if (on) $("f-yes").href = LENS + encodeURIComponent(slides[slide].open);   // the photo that is showing now
   $("d-find").hidden = !on;
   $("d-find-open").setAttribute("aria-expanded", String(on));
 }
@@ -518,9 +564,10 @@ function newItemId() {
 function note(text) { $("i-msg").textContent = text; }
 function openItemForm(it) {
   const f = $("i-form"), cs = f.elements.cat, co = f.elements.color, box = $("i-seasons"), prev = $("i-prev");
-  fm = { id: it ? it.id : newItemId(), isNew: !it, im: null, tile: null, cutCv: null, hex: "", whole: false, busy: false };
+  fm = { id: it ? it.id : newItemId(), isNew: !it, im: null, tile: null, cutCv: null, hex: "", whole: false, busy: false,
+    more: it ? (it.more || []).map((m) => Object.assign({}, m)) : [], add: [], moreChanged: false, sent: {} };
   $("i-head").textContent = it ? "Edit " + no(it) : "New item";
-  $("i-hide").hidden = !it; $("i-save").disabled = false; $("i-cut").checked = true; $("i-file").value = "";
+  $("i-hide").hidden = !it; $("i-save").disabled = false; $("i-cut").checked = true; $("i-file").value = ""; $("i-add").value = "";
   cs.replaceChildren(); co.replaceChildren();
   CAT_ORDER.concat(uniq("cat").filter((c) => CAT_ORDER.indexOf(c) < 0)).forEach((c) => { const o = el("option", null, c); o.value = c; cs.appendChild(o); });
   Object.keys(COLORS).concat(uniq("color").filter((c) => !COLORS[c])).forEach((c) => { const o = el("option", null, c); o.value = c; co.appendChild(o); });
@@ -539,7 +586,40 @@ function openItemForm(it) {
   else prev.textContent = "No photo";
   fm.hint = it ? "Choose a photo only if you want to replace the current one." : "A photo on a plain, light background works best.";
   note(fm.hint);
+  drawThumbs();
   showDialog($("it"));
+}
+function drawThumbs() {   // the item's other photos: those it has, then those waiting to be saved
+  const box = $("i-thumbs");
+  box.replaceChildren();
+  const thumb = (src, label, remove) => {
+    const t = el("div", "thumb"), im = new Image(), b = el("button", null, "×");
+    im.src = src; im.alt = "";
+    b.type = "button"; b.setAttribute("aria-label", "Remove " + label);
+    b.addEventListener("click", () => { remove(); drawThumbs(); });
+    t.appendChild(im); t.appendChild(b); box.appendChild(t);
+  };
+  fm.more.forEach((m, i) => thumb(m.f ? uploaded(m.f) : m.src, "photo " + (i + 2), () => { fm.more.splice(i, 1); fm.moreChanged = true; }));
+  fm.add.forEach((p, i) => thumb(p.url, "new photo " + (i + 1), () => { fm.add.splice(i, 1); }));
+  $("i-more-note").textContent = fm.more.length + fm.add.length ? "" : "Only the main photo so far.";
+}
+async function pickMore(e) {
+  const files = Array.prototype.slice.call(e.target.files || []);
+  e.target.value = "";
+  if (!fm || !files.length) return;
+  const was = byId[fm.id];
+  if (!fm.im && (fm.isNew || (was && was.nophoto))) {   // no main photo yet: the first one picked becomes it
+    try { fm.im = await loadImg(files.shift()); prepPhoto(); }
+    catch (err) { fm.warn = true; note("Couldn't read that photo. Try a JPEG or PNG."); return; }
+  }
+  for (const file of files) {
+    if (fm.more.length + fm.add.length >= MAX_MORE) { fm.warn = true; note("An item can have up to " + MAX_MORE + " more photos."); break; }
+    try {
+      const cv = scaled(await loadImg(file), 1400), blob = await blobOf(cv, "image/jpeg", 0.86);
+      fm.add.push({ blob: blob, url: URL.createObjectURL(blob), w: cv.width, h: cv.height });
+    } catch (err) { fm.warn = true; note("Couldn't read one of the photos. Try a JPEG or PNG."); }
+  }
+  drawThumbs();
 }
 function prepPhoto() {
   if (!fm || !fm.im) return;
@@ -555,7 +635,7 @@ function pickItemPhoto(e) {
   if (!f || !fm) return;
   loadImg(f).then((im) => { fm.im = im; prepPhoto(); }).catch(() => note("Couldn't read that photo. Try a JPEG or PNG."));
 }
-function saveItem(e) {
+async function saveItem(e) {
   e.preventDefault();
   if (!fm || fm.busy) return;
   const f = $("i-form"), id = fm.id, was = byId[id], d = Object.assign({}, store.items[id] || {});
@@ -569,22 +649,28 @@ function saveItem(e) {
   d.style = f.elements.style.value.split(",").map((s) => s.trim()).filter(Boolean).slice(0, 6);
   if (fm.isNew) { d.custom = true; d.added = today(); }
   if (!fm.im && (fm.isNew || (was && d.color !== was.color)) && COLORS[d.color]) d.hex = COLORS[d.color];
-  const done = () => {
-    saveDoc("items", id, d, (fm.isNew ? "Add item: " : "Update item: ") + d.name);
-    $("it").close(); applyEdits();
-    if ($("dlg").open) { shown = shown.map((x) => byId[x.id]).filter(Boolean); if (byId[id]) openItem(id); else $("dlg").close(); }
-  };
-  if (!fm.im) { if (fm.isNew) d.nophoto = true; done(); return; }
-  fm.busy = true; $("i-save").disabled = true; note("Saving the photo…");
-  Promise.all([blobOf(fm.tile, "image/jpeg", 0.86), fm.whole ? blobOf(fm.cutCv, "image/jpeg", 0.88) : blobOf(fm.cutCv, "image/webp", 0.9)])
-    .then((b) => upload(b[0], id + "-tile").then((tile) => upload(b[1], id + "-cut").then((cut) => [tile, cut])))
-    .then(
-      (r) => {
-        d.img = r[0]; d.cut = r[1]; d.cw = fm.cutCv.width; d.ch = fm.cutCv.height; d.hex = COLORS[d.color] || fm.hex || "#999999"; d.nophoto = false; d.photo = "Your photo";
-        fm.busy = false; done();
-      },
-      (err) => { fm.busy = false; $("i-save").disabled = false; note("Couldn't save the photo: " + gh.reason(err) + "."); }
-    );
+  if (!fm.im && fm.isNew) d.nophoto = true;
+  if (fm.im || fm.add.length) {
+    fm.busy = true; $("i-save").disabled = true;
+    note((fm.im ? 1 : 0) + fm.add.length > 1 ? "Saving the photos…" : "Saving the photo…");
+    try {   // a photo that got through is not sent again if a later one fails and Save is pressed once more
+      if (fm.im) {
+        if (!fm.sent.tile) fm.sent.tile = await upload(await blobOf(fm.tile, "image/jpeg", 0.86), id + "-tile");
+        if (!fm.sent.cut) fm.sent.cut = await upload(await (fm.whole ? blobOf(fm.cutCv, "image/jpeg", 0.88) : blobOf(fm.cutCv, "image/webp", 0.9)), id + "-cut");
+        Object.assign(d, { img: fm.sent.tile, cut: fm.sent.cut, cw: fm.cutCv.width, ch: fm.cutCv.height, hex: COLORS[d.color] || fm.hex || "#999999", nophoto: false, photo: "Your photo" });
+      }
+      for (const p of fm.add) { if (!p.f) p.f = await upload(p.blob, id + "-photo"); }
+    } catch (err) {
+      fm.busy = false; $("i-save").disabled = false;
+      note("Couldn't save the photo: " + gh.reason(err) + ".");
+      return;
+    }
+    fm.busy = false;
+  }
+  if (fm.moreChanged || fm.add.length) d.more = fm.more.concat(fm.add.map((p) => ({ f: p.f, w: p.w, h: p.h })));
+  saveDoc("items", id, d, (fm.isNew ? "Add item: " : "Update item: ") + d.name);
+  $("it").close(); applyEdits();
+  if ($("dlg").open) { shown = shown.map((x) => byId[x.id]).filter(Boolean); if (byId[id]) openItem(id); else $("dlg").close(); }
 }
 function hideItem() {
   const id = fm && fm.id;
@@ -629,7 +715,10 @@ $("d-close").addEventListener("click", () => $("dlg").close());
 $("d-prev").addEventListener("click", () => step(-1));
 $("d-next").addEventListener("click", () => step(1));
 $("d-edit").addEventListener("click", () => { if (byId[state.open]) openItemForm(byId[state.open]); });
-$("d-img").addEventListener("click", () => askFind($("d-find").hidden));
+$("d-slides").addEventListener("click", () => askFind($("d-find").hidden));
+$("d-slides").addEventListener("scroll", watchSlide, { passive: true });
+$("d-sprev").addEventListener("click", () => goSlide(slide - 1));
+$("d-snext").addEventListener("click", () => goSlide(slide + 1));
 $("d-find-open").addEventListener("click", () => askFind(true));
 $("f-no").addEventListener("click", () => askFind(false));
 $("f-yes").addEventListener("click", () => setTimeout(() => askFind(false), 0));
@@ -651,6 +740,7 @@ $("new-item").addEventListener("click", () => openItemForm(null));
 $("i-cancel").addEventListener("click", () => $("it").close());
 $("i-file").addEventListener("change", pickItemPhoto);
 $("i-cut").addEventListener("change", prepPhoto);
+$("i-add").addEventListener("change", pickMore);
 $("i-form").addEventListener("submit", saveItem);
 $("i-form").addEventListener("input", () => { if (fm && fm.warn) { fm.warn = false; note(fm.hint); } });
 $("i-hide").addEventListener("click", hideItem);

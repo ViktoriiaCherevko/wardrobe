@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2">
-  <script type="module" src="js/app.js?v=2"></script>
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <script type="module" src="js/app.js?v=3"></script>
 </head>
 <body>
 
@@ -79,19 +79,24 @@
   </div>
   <div class="d-main">
     <div class="d-ph">
-      <img id="d-img" alt="" width="960" height="1280" title="Find this item online">
-      <button class="find-open" id="d-find-open" type="button" aria-label="Find this item online" aria-expanded="false" aria-controls="d-find">
-        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      </button>
-      <div class="find" id="d-find" role="group" aria-labelledby="f-q" hidden>
-        <p class="find-q" id="f-q">Do you want to find this item on the internet?</p>
-        <div class="find-btns">
-          <a class="btn" id="f-yes" target="_blank" rel="noopener">Yes, search</a>
-          <button class="btn ghost" id="f-no" type="button">No</button>
+      <div class="frame">
+        <div class="slides" id="d-slides" title="Find this item online"></div>
+        <button class="snav prev" id="d-sprev" type="button" aria-label="Previous photo" hidden>&lsaquo;</button>
+        <button class="snav next" id="d-snext" type="button" aria-label="Next photo" hidden>&rsaquo;</button>
+        <div class="dots" id="d-dots" hidden></div>
+        <button class="find-open" id="d-find-open" type="button" aria-label="Find this item online" aria-expanded="false" aria-controls="d-find">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <div class="find" id="d-find" role="group" aria-labelledby="f-q" hidden>
+          <p class="find-q" id="f-q">Do you want to find this item on the internet?</p>
+          <div class="find-btns">
+            <a class="btn" id="f-yes" target="_blank" rel="noopener">Yes, search</a>
+            <button class="btn ghost" id="f-no" type="button">No</button>
+          </div>
+          <p class="find-note">Opens Google image search with this photo in a new tab.</p>
         </div>
-        <p class="find-note">Opens Google image search with this photo in a new tab.</p>
       </div>
-      <p class="d-cap" id="d-cap"></p>
+      <p class="d-cap" id="d-cap" aria-live="polite"></p>
     </div>
     <div class="d-body">
       <p class="d-brand" id="d-brand"></p>
@@ -99,7 +104,6 @@
       <p class="d-shop" id="d-shop" hidden><a class="shop" id="d-link" target="_blank" rel="noopener noreferrer"></a></p>
       <dl id="d-dl"></dl>
       <p class="ask" id="d-ask" hidden></p>
-      <div class="d-more" id="d-more"></div>
     </div>
   </div>
 </dialog>
@@ -139,6 +143,14 @@
         <label class="btn ghost" for="i-file">Choose photo</label><input class="vh" id="i-file" type="file" accept="image/*">
         <label class="check"><input id="i-cut" type="checkbox" checked> Remove background for collages</label>
         <p class="sync" id="i-msg">A photo on a plain, light background works best.</p>
+      </div>
+    </div>
+    <div class="i-more">
+      <p class="glabel e-add">More photos</p>
+      <div class="thumbs" id="i-thumbs"></div>
+      <div class="acts">
+        <label class="btn ghost" for="i-add">Add photos</label><input class="vh" id="i-add" type="file" accept="image/*" multiple>
+        <p class="sync" id="i-more-note"></p>
       </div>
     </div>
     <label class="fld">Name<input name="name" maxlength="80"></label>
