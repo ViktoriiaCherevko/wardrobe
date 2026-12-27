@@ -1,0 +1,176 @@
+{
+ "looks": {
+  "Umy5whzbt": {
+   "added": "2026-12-27",
+   "custom": true,
+   "id": "Umy5whzbt",
+   "items": [
+    {
+     "cx": 485,
+     "cy": 1101,
+     "fw": 570,
+     "id": "012",
+     "slot": "bottom",
+     "z": 1
+    },
+    {
+     "cx": 289,
+     "cy": 366,
+     "fw": 540,
+     "id": "027",
+     "slot": "top",
+     "z": 3
+    },
+    {
+     "cx": 904,
+     "cy": 446,
+     "fw": 486,
+     "id": "055",
+     "slot": "layer",
+     "z": 2
+    },
+    {
+     "cx": 943,
+     "cy": 1421,
+     "fw": 330,
+     "id": "049",
+     "slot": "shoes",
+     "z": 4
+    }
+   ],
+   "note": "",
+   "title": "Straight-leg sweatpants, cropped T-shirt, cropped zip hoodie",
+   "when": ""
+  },
+  "Y01": {
+   "added": "2026-12-26",
+   "custom": false,
+   "id": "Y01",
+   "items": [
+    {
+     "id": "011",
+     "slot": "top"
+    },
+    {
+     "id": "034",
+     "slot": "bottom"
+    },
+    {
+     "id": "057",
+     "slot": "shoes"
+    }
+   ],
+   "note": "All black with sneakers.",
+   "photo": "img/y01.jpg",
+   "title": "Black top and black jeans",
+   "when": "How you wear it"
+  },
+  "Y02": {
+   "added": "2026-12-26",
+   "custom": false,
+   "id": "Y02",
+   "items": [
+    {
+     "id": "002",
+     "slot": "top"
+    },
+    {
+     "id": "034",
+     "slot": "bottom"
+    }
+   ],
+   "note": "",
+   "photo": "img/y02.jpg",
+   "title": "Lace bodysuit and black jeans",
+   "when": "How you wear it"
+  },
+  "Y03": {
+   "added": "2026-12-26",
+   "custom": false,
+   "id": "Y03",
+   "items": [
+    {
+     "id": "018",
+     "slot": "bottom"
+    },
+    {
+     "id": "058",
+     "slot": "top"
+    }
+   ],
+   "note": "",
+   "photo": "img/y03.jpg",
+   "title": "Black top and cream pants",
+   "when": "How you wear it"
+  },
+  "Y04": {
+   "added": "2026-12-26",
+   "custom": false,
+   "id": "Y04",
+   "items": [
+    {
+     "id": "031",
+     "slot": "layer"
+    },
+    {
+     "id": "006",
+     "slot": "top"
+    },
+    {
+     "id": "013",
+     "slot": "bottom"
+    },
+    {
+     "id": "038",
+     "slot": "acc2"
+    },
+    {
+     "id": "055",
+     "slot": "top"
+    },
+    {
+     "id": "060",
+     "slot": "shoes"
+    }
+   ],
+   "note": "",
+   "photo": "img/y04.jpg",
+   "title": "Grey sweatsuit and biker jacket",
+   "when": "How you wear it"
+  },
+  "Y05": {
+   "added": "2026-12-26",
+   "custom": false,
+   "id": "Y05",
+   "items": [
+    {
+     "id": "005",
+     "slot": "top"
+    },
+    {
+     "id": "034",
+     "slot": "bottom"
+    }
+   ],
+   "note": "",
+   "photo": "img/y05.jpg",
+   "title": "Lace blouse and black jeans",
+   "when": "How you wear it"
+  }
+ },
+ "items": {
+  "014": {
+   "ask": "",
+   "brand": "HM",
+   "cat": "Bottoms",
+   "color": "Black",
+   "details": "High rise, zip and button fastening, five pockets",
+   "id": "014",
+   "name": "High-rise wide-leg jeans",
+   "note": "There is a second pair of black jeans, H&M: No. 034",
+   "shade": "black, slightly washed",
+   "size": "EUR 38",
+   "type": "Jeans"
+  }
+ }
+}
