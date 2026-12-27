@@ -314,6 +314,30 @@
     "Romantic",
     "Dressy"
    ]
+  },
+  "001": {
+   "name": "Sleeveless turtleneck bodysuit",
+   "brand": "Cher'17",
+   "cat": "Tops",
+   "type": "Bodysuit",
+   "color": "Black",
+   "shade": "black",
+   "size": "",
+   "details": "High neck, cut-away armholes, high-cut leg",
+   "note": "",
+   "link": "https://md-fashion.ua/store/zhinoche-chorne-bodi-cher17-chfw26435-chornyi",
+   "id": "001",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Minimal"
+   ]
   }
  }
 }
