@@ -337,7 +337,14 @@
    "style": [
     "Basics",
     "Minimal"
-   ]
+   ],
+   "img": "001-tile-my63f04g.jpg",
+   "cut": "001-cut-my63f168.webp",
+   "cw": 283,
+   "ch": 643,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "004": {
    "name": "Knit polo with contrast trim",
