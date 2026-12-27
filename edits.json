@@ -560,6 +560,70 @@
      "z": 4
     }
    ]
+  },
+  "Umy6afgh7": {
+   "id": "Umy6afgh7",
+   "when": "",
+   "title": "Women Kitten Heels Strappy Flip Flops Sandals, Black-frame glasses, The Vancouver bag",
+   "note": "",
+   "custom": true,
+   "added": "2026-12-27",
+   "items": [
+    {
+     "id": "M07",
+     "slot": "shoes",
+     "cx": 195,
+     "cy": 1442,
+     "fw": 294,
+     "fh": 250,
+     "z": 4
+    },
+    {
+     "id": "038",
+     "slot": "acc2",
+     "cx": 1020,
+     "cy": 770,
+     "fw": 170,
+     "fh": 71,
+     "z": 5
+    },
+    {
+     "id": "040",
+     "slot": "bag",
+     "cx": 985,
+     "cy": 1010,
+     "fw": 300,
+     "fh": 220,
+     "z": 4
+    },
+    {
+     "id": "039",
+     "slot": "top",
+     "cx": 257,
+     "cy": 365,
+     "fw": 258,
+     "fh": 580,
+     "z": 3
+    },
+    {
+     "id": "018",
+     "slot": "bottom",
+     "cx": 561,
+     "cy": 1011,
+     "fw": 417,
+     "fh": 960,
+     "z": 1
+    },
+    {
+     "id": "031",
+     "slot": "layer",
+     "cx": 918,
+     "cy": 332,
+     "fw": 548,
+     "fh": 640,
+     "z": 2
+    }
+   ]
   }
  },
  "items": {
