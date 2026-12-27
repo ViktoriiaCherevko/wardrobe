@@ -719,6 +719,29 @@
    "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "036": {
+   "name": "Zip cardigan with collar",
+   "brand": "H&M",
+   "cat": "Tops",
+   "type": "Cardigan",
+   "color": "Cream",
+   "shade": "cream",
+   "size": "",
+   "details": "Turn-down collar, zip, slit pockets, ribbed hem and cuffs",
+   "note": "",
+   "link": "https://www2.hm.com/uk_ua/productpage.1354239001.html",
+   "id": "036",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Casual",
+    "Romantic"
+   ]
   }
  }
 }
