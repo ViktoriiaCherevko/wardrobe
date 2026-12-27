@@ -1,46 +1,50 @@
 {
  "looks": {
   "Umy5whzbt": {
-   "added": "2026-12-27",
-   "custom": true,
    "id": "Umy5whzbt",
+   "when": "",
+   "title": "Straight-leg sweatpants, cropped T-shirt, cropped zip hoodie",
+   "note": "",
+   "custom": true,
+   "added": "2026-12-27",
    "items": [
     {
+     "id": "012",
+     "slot": "bottom",
      "cx": 485,
      "cy": 1101,
      "fw": 570,
-     "id": "012",
-     "slot": "bottom",
+     "fh": 961,
      "z": 1
     },
     {
+     "id": "027",
+     "slot": "top",
      "cx": 289,
      "cy": 366,
      "fw": 540,
-     "id": "027",
-     "slot": "top",
+     "fh": 478,
      "z": 3
     },
     {
+     "id": "055",
+     "slot": "layer",
      "cx": 904,
      "cy": 446,
      "fw": 486,
-     "id": "055",
-     "slot": "layer",
+     "fh": 640,
      "z": 2
     },
     {
-     "cx": 943,
-     "cy": 1421,
-     "fw": 330,
-     "id": "049",
+     "id": "M03",
      "slot": "shoes",
-     "z": 4
+     "cx": 1000,
+     "cy": 1450,
+     "fw": 330,
+     "fh": 173,
+     "z": 5
     }
-   ],
-   "note": "",
-   "title": "Straight-leg sweatpants, cropped T-shirt, cropped zip hoodie",
-   "when": ""
+   ]
   },
   "Y01": {
    "id": "Y01",
