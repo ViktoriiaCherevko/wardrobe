@@ -1770,6 +1770,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M10": {
+   "name": "White Faux Leather V-Cut Mules",
+   "brand": "",
+   "cat": "Shoes",
+   "type": "",
+   "color": "Beige",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M10",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-27",
+   "img": "M10-tile-my67z159.jpg",
+   "cut": "M10-cut-my67z2l5.png",
+   "cw": 744,
+   "ch": 393,
+   "hex": "#D2BC9E",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
