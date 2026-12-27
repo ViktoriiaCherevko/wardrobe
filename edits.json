@@ -1710,6 +1710,36 @@
    "hex": "#C4302B",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M08": {
+   "name": "adidas Men's Grand Court 3.0 Sneakers",
+   "brand": "Adidas",
+   "cat": "Shoes",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M08",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-27",
+   "img": "M08-tile-my67kdru.jpg",
+   "cut": "M08-cut-my67kf2g.png",
+   "cw": 370,
+   "ch": 164,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
