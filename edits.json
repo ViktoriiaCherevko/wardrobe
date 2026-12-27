@@ -1740,6 +1740,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M09": {
+   "name": "Under Armour Men's Velociti Pace Running Shoes",
+   "brand": "Under Armour",
+   "cat": "Shoes",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M09",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-27",
+   "img": "M09-tile-my67lcj7.jpg",
+   "cut": "M09-cut-my67ldtp.png",
+   "cw": 584,
+   "ch": 258,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
