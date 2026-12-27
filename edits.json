@@ -665,6 +665,31 @@
     "Romantic",
     "Dressy"
    ]
+  },
+  "033": {
+   "name": "Shirt with wide cuffs",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "Shirt",
+   "color": "White",
+   "shade": "white",
+   "size": "",
+   "details": "Turn-down collar, button fastening, wide cuffs",
+   "note": "",
+   "link": "https://www.zara.com/iq/en/zw-collection-100-linen-shirt-p04786030.html",
+   "id": "033",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Office",
+    "Minimal"
+   ]
   }
  }
 }
