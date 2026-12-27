@@ -620,6 +620,29 @@
     "Casual",
     "Minimal"
    ]
+  },
+  "028": {
+   "name": "Lace-up back top",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "Top",
+   "color": "Black",
+   "shade": "black",
+   "size": "",
+   "details": "Long sleeves, deep open back with criss-cross lacing and ties",
+   "note": "",
+   "link": "https://www.zara.com/ca/en/cross-back-knit-top-p03433006.html",
+   "id": "028",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Dressy",
+    "Minimal"
+   ]
   }
  }
 }
