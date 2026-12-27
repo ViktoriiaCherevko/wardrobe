@@ -690,6 +690,35 @@
     "Office",
     "Minimal"
    ]
+  },
+  "035": {
+   "name": "Cropped turtleneck sweater",
+   "brand": "",
+   "cat": "Tops",
+   "type": "Sweater",
+   "color": "Beige",
+   "shade": "beige",
+   "size": "",
+   "details": "Chunky roll neck, long sleeves",
+   "note": "",
+   "link": "",
+   "id": "035",
+   "ask": "",
+   "season": [
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Casual",
+    "Minimal"
+   ],
+   "img": "035-tile-my642eqp.jpg",
+   "cut": "035-cut-my642g1j.webp",
+   "cw": 640,
+   "ch": 725,
+   "hex": "#D2BC9E",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
