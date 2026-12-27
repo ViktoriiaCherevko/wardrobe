@@ -340,6 +340,40 @@
      "z": 4
     }
    ]
+  },
+  "L09": {
+   "id": "L09",
+   "when": "Evening",
+   "title": "Grey dress, biker jacket and black loafers",
+   "note": "The tailored dress and the tough biker jacket balance each other. Wear the jacket open; the belt can stay undone.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "030",
+     "slot": "dress",
+     "cx": 420,
+     "cy": 900,
+     "fw": 575,
+     "z": 1
+    },
+    {
+     "id": "031",
+     "slot": "layer",
+     "cx": 800,
+     "cy": 480,
+     "fw": 548,
+     "z": 2
+    },
+    {
+     "id": "024",
+     "slot": "shoes",
+     "cx": 960,
+     "cy": 1410,
+     "fw": 330,
+     "z": 4
+    }
+   ]
   }
  },
  "items": {
