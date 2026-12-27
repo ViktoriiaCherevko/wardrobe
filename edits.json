@@ -571,6 +571,30 @@
     "Romantic",
     "Dressy"
    ]
+  },
+  "021": {
+   "name": "Crew-neck cardigan",
+   "brand": "Pacific Republic",
+   "cat": "Tops",
+   "type": "Cardigan",
+   "color": "Grey",
+   "shade": "grey marl",
+   "size": "",
+   "details": "Round neck, button fastening, ribbed hem and cuffs",
+   "note": "",
+   "link": "https://www.pullandbear.com/ca/soft-touch-cardigan-l07563302?cS=803&pelement=750073475",
+   "id": "021",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Casual",
+    "Minimal"
+   ]
   }
  }
 }
