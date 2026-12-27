@@ -496,6 +496,52 @@
      "z": 5
     }
    ]
+  },
+  "L02": {
+   "id": "L02",
+   "when": "Evening",
+   "title": "Lace blouse over a black top",
+   "note": "The black top under the blouse covers the sheer lace and ties the top half to the jeans. The blouse is cropped, so leave it untucked.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "014",
+     "slot": "bottom",
+     "cx": 540,
+     "cy": 1110,
+     "fw": 556,
+     "fh": 960,
+     "z": 1
+    },
+    {
+     "id": "011",
+     "slot": "layer",
+     "cx": 800,
+     "cy": 430,
+     "fw": 600,
+     "fh": 591,
+     "z": 2
+    },
+    {
+     "id": "005",
+     "slot": "top",
+     "cx": 390,
+     "cy": 400,
+     "fw": 479,
+     "fh": 580,
+     "z": 3
+    },
+    {
+     "id": "M10",
+     "slot": "shoes",
+     "cx": 960,
+     "cy": 1410,
+     "fw": 330,
+     "fh": 174,
+     "z": 4
+    }
+   ]
   }
  },
  "items": {
