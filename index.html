@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Wardrobe</title>
+  <meta name="description" content="A personal wardrobe: every piece with a photo, and outfits built from them.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+
+<header class="wrap top">
+  <p class="eyebrow" id="updated">Wardrobe and outfits</p>
+  <h1>My Wardrobe</h1>
+  <p class="lede" id="lede"></p>
+  <div class="bar" id="bar" role="img" aria-label="Wardrobe colours by number of items"></div>
+</header>
+
+<nav class="wrap tabs" role="tablist" aria-label="Sections">
+  <button class="tab" id="tab-looks" role="tab" type="button" aria-selected="true" aria-controls="view-looks">Outfits <small id="n-looks"></small></button>
+  <button class="tab" id="tab-items" role="tab" type="button" aria-selected="false" aria-controls="view-items">Items <small id="n-items"></small></button>
+</nav>
+
+<div class="wrap syncbar">
+  <p class="sync" id="sync" aria-live="polite">Loading your edits…</p>
+  <button class="link" id="gh-retry" type="button" hidden>Retry</button>
+  <button class="link" id="gh-open" type="button" hidden>Connect GitHub</button>
+</div>
+
+<!-- Outfits -->
+<div id="view-looks" role="tabpanel" aria-labelledby="tab-looks">
+  <section class="wrap" id="looks" aria-label="Outfits">
+    <div id="look-tools" hidden>
+      <p class="hint">Build an outfit on a board, or add a photo of how you wear something and tag the pieces in it. Every outfit can be edited.</p>
+      <div class="acts lk-bar">
+        <button class="btn" id="new-look" type="button">Build an outfit</button>
+        <button class="btn ghost" id="new-photo" type="button">Add my photo</button>
+        <input id="f-look" type="file" accept="image/*" hidden>
+      </div>
+    </div>
+    <div class="looks" id="look-list"></div>
+  </section>
+</div>
+
+<!-- Items -->
+<div id="view-items" role="tabpanel" aria-labelledby="tab-items" hidden>
+  <section class="wrap filters" aria-label="Filters">
+    <div class="acts" id="item-tools" hidden><button class="btn" id="new-item" type="button">Add an item</button></div>
+    <label class="search"><span class="vh">Search the wardrobe</span><input id="q" type="search" placeholder="Search: cardigan, Zara, lace" autocomplete="off" enterkeyhint="search"></label>
+    <div class="row" id="f-cat" role="group" aria-label="Category"></div>
+    <div class="row" id="f-color" role="group" aria-label="Colour"></div>
+    <details class="more" id="more">
+      <summary>Season, style, brand</summary>
+      <p class="glabel">Season</p><div class="row" id="f-season" role="group" aria-label="Season"></div>
+      <p class="glabel">Style</p><div class="row" id="f-style" role="group" aria-label="Style"></div>
+      <p class="glabel">Brand</p><div class="row" id="f-brand" role="group" aria-label="Brand"></div>
+    </details>
+    <p class="status" id="status" aria-live="polite" hidden></p>
+  </section>
+  <main class="wrap" id="list"></main>
+</div>
+
+<!-- Item card -->
+<dialog id="dlg" aria-labelledby="d-name">
+  <div class="d-nav">
+    <span class="d-no" id="d-no"></span>
+    <span class="d-btns">
+      <button class="ib" id="d-prev" type="button" aria-label="Previous item">&larr;</button>
+      <button class="ib" id="d-next" type="button" aria-label="Next item">&rarr;</button>
+      <button class="ib" id="d-edit" type="button" hidden>Edit</button>
+      <button class="ib" id="d-close" type="button">Close</button>
+    </span>
+  </div>
+  <div class="d-main">
+    <div class="d-ph"><img id="d-img" alt="" width="960" height="1280"><p class="d-cap" id="d-cap"></p></div>
+    <div class="d-body">
+      <p class="d-brand" id="d-brand"></p>
+      <h2 id="d-name"></h2>
+      <dl id="d-dl"></dl>
+      <p class="ask" id="d-ask" hidden></p>
+      <div class="d-more" id="d-more"></div>
+    </div>
+  </div>
+</dialog>
+
+<!-- Outfit editor -->
+<dialog id="ed" aria-labelledby="e-head">
+  <div class="d-nav">
+    <span class="d-no" id="e-head">Outfit</span>
+    <span class="d-btns"><button class="ib" id="e-cancel" type="button">Cancel</button><button class="ib go" id="e-save" type="button">Save</button></span>
+  </div>
+  <div class="e-body">
+    <div id="e-stage"></div>
+    <div class="e-tools" id="e-tools"></div>
+    <ul class="e-parts" id="e-parts" aria-label="Pieces in this outfit"></ul>
+    <div>
+      <p class="glabel e-add">Add a piece</p>
+      <div class="row e-cats" id="e-cats"></div>
+      <div class="pick" id="e-pick"></div>
+    </div>
+    <label class="fld">Occasion<input id="e-when" list="e-whens" maxlength="40" placeholder="Everyday, office, evening"><datalist id="e-whens"></datalist></label>
+    <label class="fld">Title<input id="e-title" maxlength="90"></label>
+    <label class="fld">Styling tip<textarea id="e-note" maxlength="400"></textarea></label>
+    <div class="e-row"><button class="btn warn" id="e-del" type="button">Delete outfit</button></div>
+  </div>
+</dialog>
+
+<!-- Item form: a new item, or changes to an existing one -->
+<dialog id="it" aria-labelledby="i-head">
+  <div class="d-nav">
+    <span class="d-no" id="i-head">Item</span>
+    <span class="d-btns"><button class="ib" id="i-cancel" type="button">Cancel</button><button class="ib go" id="i-save" type="submit" form="i-form">Save</button></span>
+  </div>
+  <form class="e-body" id="i-form">
+    <div class="i-photo">
+      <div class="i-prev" id="i-prev">No photo</div>
+      <div class="i-col">
+        <label class="btn ghost" for="i-file">Choose photo</label><input class="vh" id="i-file" type="file" accept="image/*">
+        <label class="check"><input id="i-cut" type="checkbox" checked> Remove background for collages</label>
+        <p class="sync" id="i-msg">A photo on a plain, light background works best.</p>
+      </div>
+    </div>
+    <label class="fld">Name<input name="name" required maxlength="80"></label>
+    <label class="fld">Brand<input name="brand" maxlength="40"></label>
+    <label class="fld">Category<select name="cat"></select></label>
+    <label class="fld">Type<input name="type" maxlength="40" placeholder="Jeans, blazer, sneakers"></label>
+    <label class="fld">Colour for the filter<select name="color"></select></label>
+    <label class="fld">Shade in words<input name="shade" maxlength="60"></label>
+    <label class="fld">Size<input name="size" maxlength="20"></label>
+    <fieldset class="seasons" id="i-seasons"><legend>Season</legend></fieldset>
+    <label class="fld">Style, comma-separated<input name="style" maxlength="80" placeholder="Casual, Office"></label>
+    <label class="fld">Details<textarea name="details" maxlength="300"></textarea></label>
+    <label class="fld">Note<textarea name="note" maxlength="300"></textarea></label>
+    <div class="e-row"><button class="btn warn" id="i-hide" type="button">Remove from wardrobe</button></div>
+  </form>
+</dialog>
+
+<!-- GitHub connection: lets the owner save changes from this device -->
+<dialog id="gh" aria-labelledby="g-head">
+  <div class="d-nav">
+    <span class="d-no" id="g-head">GitHub</span>
+    <span class="d-btns"><button class="ib" id="g-close" type="button">Close</button></span>
+  </div>
+  <form class="e-body" id="g-form">
+    <p class="g-text" id="g-text"></p>
+    <ol class="g-steps" id="g-steps">
+      <li>On GitHub, open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">New fine-grained personal access token</a>.</li>
+      <li>Give it a name and an expiration date.</li>
+      <li>Repository access: <b>Only select repositories</b>, then choose this wardrobe's repository.</li>
+      <li>Permissions, Repository permissions, <b>Contents: Read and write</b>.</li>
+      <li>Generate the token, copy it and paste it here.</li>
+    </ol>
+    <label class="fld" id="g-fld">Access key<input id="g-key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…"></label>
+    <p class="sync" id="g-msg" aria-live="polite"></p>
+    <div class="e-row">
+      <button class="btn" id="g-connect" type="submit">Connect</button>
+      <button class="btn warn" id="g-off" type="button" hidden>Disconnect this device</button>
+    </div>
+  </form>
+</dialog>
+
+</body>
+</html>
