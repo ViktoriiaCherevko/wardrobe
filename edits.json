@@ -290,6 +290,30 @@
     "Casual",
     "Preppy"
    ]
+  },
+  "005": {
+   "name": "Lace blouse with stand collar",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "Blouse",
+   "color": "Cream",
+   "shade": "ivory",
+   "size": "",
+   "details": "Stand collar and placket with satin trim, covered buttons, voluminous elasticated sleeves, scalloped hem",
+   "note": "New, with tags. Semi-sheer: needs a top underneath",
+   "link": "https://www.zara.com/ca/en/lace-button-front-top-p01067629.html",
+   "id": "005",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Romantic",
+    "Dressy"
+   ]
   }
  }
 }
