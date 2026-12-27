@@ -788,6 +788,26 @@
     "Office",
     "Minimal"
    ]
+  },
+  "054": {
+   "name": "Striped halter waistcoat",
+   "brand": "Bershka",
+   "cat": "Tops",
+   "type": "Waistcoat",
+   "color": "Beige",
+   "shade": "sand with white stripes",
+   "size": "",
+   "details": "Halter stand collar, keyhole opening, four knot fastenings, open back",
+   "note": "",
+   "link": "https://www.bershka.com/in/halter-waistcoat-with-clasps-c0p236554423.html",
+   "id": "054",
+   "ask": "",
+   "season": [
+    "Summer"
+   ],
+   "style": [
+    "Dressy"
+   ]
   }
  }
 }
