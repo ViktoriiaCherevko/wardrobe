@@ -1016,6 +1016,28 @@
     "Basics",
     "Casual"
    ]
+  },
+  "053": {
+   "name": "Linen palazzo pants",
+   "brand": "Banana Republic",
+   "cat": "Bottoms",
+   "type": "Trousers",
+   "color": "White",
+   "shade": "off-white",
+   "size": "",
+   "details": "Pleats, button tabs at the waist, side pockets",
+   "note": "",
+   "link": "https://www.gap.co.uk/style/ls422088/k81090",
+   "id": "053",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer"
+   ],
+   "style": [
+    "Minimal",
+    "Dressy"
+   ]
   }
  }
 }
