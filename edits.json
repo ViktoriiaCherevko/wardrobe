@@ -1560,6 +1560,36 @@
      "h": 1400
     }
    ]
+  },
+  "M03": {
+   "name": "Nike Air Max Moto 2K",
+   "brand": "Nike",
+   "cat": "Shoes",
+   "type": "",
+   "color": "White",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.nike.com/ca/t/air-max-moto-2k-womens-shoes-EWlo1pQY/IH7803-100",
+   "id": "M03",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-27",
+   "img": "M03-tile-my67bso3.jpg",
+   "cut": "M03-cut-my67bu0x.png",
+   "cw": 760,
+   "ch": 399,
+   "hex": "#FBFAF7",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
