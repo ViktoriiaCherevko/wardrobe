@@ -1650,6 +1650,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M06": {
+   "name": "UGG Classic Ultra Mini Platform Boot",
+   "brand": "UGG",
+   "cat": "Shoes",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.sportinglife.ca/en-CA/shoes/women/casual-boots/womens-classic-ultra-mini-platform-boot/25774753_000_060.html?gad_source=1&gad_campaignid=16520906793&gclid=Cj0KCQiAi8PZBhDKARIsAMAwa62sqF6djDAYHG-5lQyW9Iuuj5L7pjfimCPBmjNeMTCRd-sGPhk0_kkaAnJqEALw_wcB",
+   "id": "M06",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-27",
+   "img": "M06-tile-my67gdo7.jpg",
+   "cut": "M06-cut-my67gf4a.png",
+   "cw": 725,
+   "ch": 429,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
