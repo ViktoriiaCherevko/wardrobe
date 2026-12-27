@@ -399,6 +399,37 @@
    "hex": "#9B9B9B",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "019": {
+   "name": "Striped shirt",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "Shirt",
+   "color": "Light blue",
+   "shade": "light blue with white stripes",
+   "size": "",
+   "details": "Turn-down collar, button fastening, wide cuffs",
+   "note": "",
+   "link": "",
+   "id": "019",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall"
+   ],
+   "style": [
+    "Casual",
+    "Office",
+    "Preppy"
+   ],
+   "img": "019-tile-my63k1cr.jpg",
+   "cut": "019-cut-my63k2ha.webp",
+   "cw": 422,
+   "ch": 434,
+   "hex": "#9CC4E4",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
