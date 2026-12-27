@@ -1151,6 +1151,31 @@
    "style": [
     "Casual"
    ]
+  },
+  "040": {
+   "name": "The Vancouver bag",
+   "brand": "DeMellier",
+   "cat": "Bags",
+   "type": "Bag",
+   "color": "Black",
+   "shade": "black, gold-tone hardware",
+   "size": "",
+   "details": "Flap with a gold-tone two-bar clasp, crossbody strap",
+   "note": "Second black bag: Celine, No. 059",
+   "link": "https://demellierlondon.com/products/the-vancouver-black-smooth",
+   "id": "040",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Office",
+    "Minimal"
+   ]
   }
  }
 }
