@@ -766,6 +766,28 @@
     "Basics",
     "Minimal"
    ]
+  },
+  "051": {
+   "name": "Linen waistcoat",
+   "brand": "Mango",
+   "cat": "Tops",
+   "type": "Waistcoat",
+   "color": "Cream",
+   "shade": "cream",
+   "size": "",
+   "details": "V-neck, four buttons, welt pockets",
+   "note": "",
+   "link": "https://shop.mango.com/mm/en/p/women/gilets/suit/linen-suit-waistcoat/67067112/05/00",
+   "id": "051",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer"
+   ],
+   "style": [
+    "Office",
+    "Minimal"
+   ]
   }
  }
 }
