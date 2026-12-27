@@ -1207,6 +1207,29 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "022": {
+   "name": "Lace bralette",
+   "brand": "H&M",
+   "cat": "Lingerie",
+   "type": "Bralette",
+   "color": "Cream",
+   "shade": "cream",
+   "size": "",
+   "details": "Deep V-neck, wide lace straps, scalloped edges",
+   "note": "",
+   "link": "https://www2.hm.com/fr_ch/productpage.1342461001.html",
+   "id": "022",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Romantic"
+   ]
   }
  }
 }
