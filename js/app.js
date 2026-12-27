@@ -18,7 +18,8 @@ const SLOTS = { bottom: [540, 1110, 620, 960, 1], dress: [500, 820, 660, 1280, 1
   bag: [985, 1010, 300, 300, 4], shoes: [960, 1410, 330, 250, 4], acc: [185, 1390, 230, 230, 5], acc2: [1020, 770, 170, 170, 5] };
 const PART_ORDER = ["dress", "top", "layer", "bottom", "shoes", "bag", "acc", "acc2"];
 const CAT_SLOT = { "Bottoms": "bottom", "Dresses": "dress", "Shoes": "shoes", "Bags": "bag", "Accessories": "acc2", "Outerwear": "layer" };
-const TEXT = ["name", "brand", "type", "shade", "print", "fabric", "fit", "details", "layer", "size", "ref", "note", "ask", "photo"];
+const TEXT = ["name", "brand", "type", "shade", "print", "fabric", "fit", "details", "layer", "size", "ref", "note", "ask", "photo", "link"];
+const LENS = "https://lens.google.com/uploadbyurl?url=";   // Google's image search for a photo that is public on the web
 const STATUS = {
   view: "View only. Connect GitHub on this device to add and edit.",
   expired: "Your GitHub key no longer works. Connect again to edit.",
@@ -53,6 +54,18 @@ function tileSrc(it) { return it.img ? uploaded(it.img) : "img/" + it.id + ".jpg
 function thumbSrc(it) { return it.img ? uploaded(it.img) : "img/" + it.id + "s.jpg"; }
 function cutSrc(it) { return it.cut ? uploaded(it.cut) : "cut/" + it.id + ".webp"; }
 function shot(lk) { return lk.pid ? uploaded(lk.pid) : (lk.photo || ""); }
+function publicPhoto(it) { return it.img ? gh.fileUrl(it.img) : new URL("img/" + it.id + ".jpg", location.href).href; }   // an address Google can open
+
+// A shop link as typed: "" when empty, a full http(s) address when valid, null when it is not a web address.
+function cleanLink(v) {
+  v = String(v || "").trim();
+  if (!v) return "";
+  if (!/^[a-z][a-z0-9+.-]*:/i.test(v)) v = "https://" + v;
+  try {
+    const u = new URL(v);
+    return (u.protocol === "https:" || u.protocol === "http:") && u.hostname.indexOf(".") > 0 ? u.href : null;
+  } catch (e) { return null; }
+}
 
 function setView(v) {
   state.view = v;
@@ -239,6 +252,11 @@ function openItem(id) {
   if (!it) return;
   state.open = lastOpen = id;
   $("d-no").textContent = no(it); $("d-brand").textContent = it.brand; $("d-name").textContent = it.name;
+  const link = cleanLink(it.link);
+  $("d-shop").hidden = !link;
+  if (link) { $("d-link").href = link; $("d-link").textContent = "Shop page: " + new URL(link).hostname.replace(/^www\./, "") + " ↗"; }
+  askFind(false);
+  $("d-find-open").hidden = !!it.nophoto;
   const img = $("d-img");
   img.hidden = !!it.nophoto;
   if (it.nophoto) img.removeAttribute("src"); else { img.src = tileSrc(it); img.alt = it.name + ", " + it.shade; }
@@ -270,6 +288,12 @@ function openItem(id) {
   showDialog($("dlg"));
 }
 function step(d) { const i = shown.map((x) => x.id).indexOf(state.open) + d; if (i >= 0 && i < shown.length) openItem(shown[i].id); }
+function askFind(show) {   // the small "find this item online?" window on the photo
+  const it = byId[state.open], on = !!show && !!it && !it.nophoto;
+  if (on) $("f-yes").href = LENS + encodeURIComponent(publicPhoto(it));
+  $("d-find").hidden = !on;
+  $("d-find-open").setAttribute("aria-expanded", String(on));
+}
 
 /* ---------- the owner's edits on top of the base catalogue ---------- */
 function tidy(it) {
@@ -507,12 +531,14 @@ function openItemForm(it) {
     l.appendChild(c); l.appendChild(document.createTextNode(" " + s)); box.appendChild(l);
   });
   EDIT.forEach((k) => { f.elements[k].value = it ? (it[k] || "") : ""; });
+  f.elements.link.value = it ? (it.link || "") : "";
   if (!it) { cs.value = state.cat || "Tops"; co.value = "Black"; }
   f.elements.style.value = it ? it.style.join(", ") : "";
   prev.replaceChildren();
   if (it && !it.nophoto) { const im = new Image(); im.src = it.cw ? cutSrc(it) : thumbSrc(it); im.alt = ""; prev.appendChild(im); }
   else prev.textContent = "No photo";
-  note(it ? "Choose a photo only if you want to replace the current one." : "A photo on a plain, light background works best.");
+  fm.hint = it ? "Choose a photo only if you want to replace the current one." : "A photo on a plain, light background works best.";
+  note(fm.hint);
   showDialog($("it"));
 }
 function prepPhoto() {
@@ -534,8 +560,11 @@ function saveItem(e) {
   if (!fm || fm.busy) return;
   const f = $("i-form"), id = fm.id, was = byId[id], d = Object.assign({}, store.items[id] || {});
   EDIT.forEach((k) => { d[k] = f.elements[k].value.trim(); });
-  if (!d.name) return;
-  d.id = id; d.ask = "";
+  const link = cleanLink(f.elements.link.value);
+  const stop = (text, field) => { fm.warn = true; note(text); $("it").scrollTop = 0; field.focus({ preventScroll: true }); };
+  if (!d.name) { stop("Give the item a name.", f.elements.name); return; }
+  if (link === null) { stop("The shop link doesn't look like a web address. It should start with https://", f.elements.link); return; }
+  d.link = link; d.id = id; d.ask = "";
   d.season = SEASONS.filter((s) => f.elements["s-" + s].checked);
   d.style = f.elements.style.value.split(",").map((s) => s.trim()).filter(Boolean).slice(0, 6);
   if (fm.isNew) { d.custom = true; d.added = today(); }
@@ -600,6 +629,10 @@ $("d-close").addEventListener("click", () => $("dlg").close());
 $("d-prev").addEventListener("click", () => step(-1));
 $("d-next").addEventListener("click", () => step(1));
 $("d-edit").addEventListener("click", () => { if (byId[state.open]) openItemForm(byId[state.open]); });
+$("d-img").addEventListener("click", () => askFind($("d-find").hidden));
+$("d-find-open").addEventListener("click", () => askFind(true));
+$("f-no").addEventListener("click", () => askFind(false));
+$("f-yes").addEventListener("click", () => setTimeout(() => askFind(false), 0));
 $("dlg").addEventListener("click", (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); });
 $("dlg").addEventListener("keydown", (e) => { if ($("it").open) return; if (e.key === "ArrowLeft") step(-1); else if (e.key === "ArrowRight") step(1); });
 $("dlg").addEventListener("close", () => {
@@ -619,6 +652,7 @@ $("i-cancel").addEventListener("click", () => $("it").close());
 $("i-file").addEventListener("change", pickItemPhoto);
 $("i-cut").addEventListener("change", prepPhoto);
 $("i-form").addEventListener("submit", saveItem);
+$("i-form").addEventListener("input", () => { if (fm && fm.warn) { fm.warn = false; note(fm.hint); } });
 $("i-hide").addEventListener("click", hideItem);
 $("it").addEventListener("close", unlock);
 $("gh-open").addEventListener("click", openGitHub);
