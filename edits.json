@@ -267,6 +267,29 @@
    "nophoto": false,
    "photo": "Your photo",
    "hidden": true
+  },
+  "003": {
+   "name": "Collared cardigan",
+   "brand": "Cher'17",
+   "cat": "Tops",
+   "type": "Cardigan",
+   "color": "Grey",
+   "shade": "grey marl",
+   "size": "",
+   "details": "Turn-down collar, mother-of-pearl buttons, logo badge on the chest, ribbed cuffs and hem",
+   "note": "Label: CHER special, Atelier Knit",
+   "link": "https://cher17.com/product/dzhemper-na-gudzikah-z-metalevim-logo-sirij",
+   "id": "003",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Casual",
+    "Preppy"
+   ]
   }
  }
 }
