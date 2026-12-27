@@ -430,6 +430,31 @@
    "hex": "#9CC4E4",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "008": {
+   "name": "Blouse with scarf collar",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "Blouse",
+   "color": "Cream",
+   "shade": "cream",
+   "size": "M",
+   "details": "Long scarf at the neck: tie it in a bow or leave it loose. Sleeves on wide cuffs",
+   "note": "Slightly sheer: needs a top underneath",
+   "link": "https://www.zara.com/ca/en/zw-collection-satin-effect-tie-shirt-p04786024.html",
+   "id": "008",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Romantic",
+    "Dressy",
+    "Office"
+   ]
   }
  }
 }
