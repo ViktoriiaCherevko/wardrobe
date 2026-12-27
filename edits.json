@@ -1284,6 +1284,34 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "032": {
+   "name": "Hooded ski jacket",
+   "brand": "Zara",
+   "cat": "Outerwear",
+   "type": "Jacket",
+   "color": "Cream",
+   "shade": "off-white",
+   "size": "",
+   "details": "Hood, high collar, snaps and zip, zip pockets, black hardware",
+   "note": "",
+   "link": "",
+   "id": "032",
+   "ask": "",
+   "season": [
+    "Winter"
+   ],
+   "style": [
+    "Sporty",
+    "Casual"
+   ],
+   "more": [
+    {
+     "f": "032-photo-my65r9xd.jpg",
+     "w": 829,
+     "h": 829
+    }
+   ]
   }
  }
 }
