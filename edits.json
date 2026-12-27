@@ -171,6 +171,37 @@
    "shade": "black, slightly washed",
    "size": "EUR 38",
    "type": "Jeans"
+  },
+  "M01": {
+   "name": "crocs",
+   "brand": "crocs",
+   "cat": "Shoes",
+   "type": "",
+   "color": "White",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "id": "M01",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "life"
+   ],
+   "custom": true,
+   "added": "2026-12-27",
+   "img": "M01-tile-my62bwng.jpg",
+   "cut": "M01-cut-my62bxmh.webp",
+   "cw": 653,
+   "ch": 636,
+   "hex": "#FBFAF7",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
