@@ -235,7 +235,8 @@
    "ch": 636,
    "hex": "#FBFAF7",
    "nophoto": false,
-   "photo": "Your photo"
+   "photo": "Your photo",
+   "hidden": true
   },
   "M02": {
    "name": "crocs",
