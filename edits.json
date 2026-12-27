@@ -636,6 +636,70 @@
      "z": 2
     }
    ]
+  },
+  "L03": {
+   "id": "L03",
+   "when": "Weekend",
+   "title": "Bodysuit, fluffy cardigan and wide-leg sweatpants",
+   "note": "The sleek bodysuit balances the voluminous cardigan and wide pants. The cardigan is short, so the waist stays defined.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "013",
+     "slot": "bottom",
+     "cx": 540,
+     "cy": 1110,
+     "fw": 620,
+     "fh": 906,
+     "z": 1
+    },
+    {
+     "id": "009",
+     "slot": "layer",
+     "cx": 800,
+     "cy": 430,
+     "fw": 525,
+     "fh": 640,
+     "z": 2
+    },
+    {
+     "id": "001",
+     "slot": "top",
+     "cx": 390,
+     "cy": 400,
+     "fw": 255,
+     "fh": 580,
+     "z": 3
+    },
+    {
+     "id": "M10",
+     "slot": "shoes",
+     "cx": 979,
+     "cy": 1001,
+     "fw": 330,
+     "fh": 174,
+     "z": 4
+    },
+    {
+     "id": "037",
+     "slot": "acc2",
+     "cx": 170,
+     "cy": 772,
+     "fw": 196,
+     "fh": 80,
+     "z": 5
+    },
+    {
+     "id": "040",
+     "slot": "bag",
+     "cx": 173,
+     "cy": 966,
+     "fw": 300,
+     "fh": 220,
+     "z": 4
+    }
+   ]
   }
  },
  "items": {
