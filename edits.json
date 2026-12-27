@@ -1059,6 +1059,28 @@
     "Romantic",
     "Dressy"
    ]
+  },
+  "048": {
+   "name": "Chuck Taylor high-top sneakers",
+   "brand": "Converse",
+   "cat": "Shoes",
+   "type": "Sneakers",
+   "color": "White",
+   "shade": "white",
+   "size": "",
+   "details": "Lace-up, rubber toe cap, red and navy stripes on the sole",
+   "note": "",
+   "link": "https://www.nike.com/t/converse-chuck-taylor-all-star-high-top-unisex-shoe-xX439O",
+   "id": "048",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall"
+   ],
+   "style": [
+    "Casual"
+   ]
   }
  }
 }
