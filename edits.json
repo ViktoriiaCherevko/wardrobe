@@ -43,9 +43,12 @@
    "when": ""
   },
   "Y01": {
-   "added": "2026-12-26",
-   "custom": false,
    "id": "Y01",
+   "when": "How you wear it",
+   "title": "Black top and black jeans",
+   "note": "All black with sneakers.",
+   "custom": false,
+   "added": "2026-12-26",
    "items": [
     {
      "id": "011",
@@ -58,12 +61,13 @@
     {
      "id": "057",
      "slot": "shoes"
+    },
+    {
+     "id": "038",
+     "slot": "acc2"
     }
    ],
-   "note": "All black with sneakers.",
-   "photo": "img/y01.jpg",
-   "title": "Black top and black jeans",
-   "when": "How you wear it"
+   "photo": "img/y01.jpg"
   },
   "Y02": {
    "added": "2026-12-26",
