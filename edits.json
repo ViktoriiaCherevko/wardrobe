@@ -1680,6 +1680,36 @@
    "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M07": {
+   "name": "Women Kitten Heels Strappy Flip Flops Sandals",
+   "brand": "",
+   "cat": "Shoes",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M07",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-27",
+   "img": "M07-tile-my67j30u.jpg",
+   "cut": "M07-cut-my67j4fz.png",
+   "cw": 760,
+   "ch": 647,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
