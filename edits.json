@@ -428,6 +428,70 @@
      "z": 4
     }
    ]
+  },
+  "L11": {
+   "id": "L11",
+   "when": "Summer",
+   "title": "White shorts, black bodysuit and blazer",
+   "note": "Your shorts-and-black-top combination, just more polished: blazer over the shoulders, bag worn crossbody.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "042",
+     "slot": "bottom",
+     "cx": 554,
+     "cy": 992,
+     "fw": 430,
+     "fh": 353,
+     "z": 1
+    },
+    {
+     "id": "045",
+     "slot": "layer",
+     "cx": 800,
+     "cy": 430,
+     "fw": 550,
+     "fh": 640,
+     "z": 2
+    },
+    {
+     "id": "039",
+     "slot": "top",
+     "cx": 390,
+     "cy": 400,
+     "fw": 258,
+     "fh": 580,
+     "z": 3
+    },
+    {
+     "id": "049",
+     "slot": "shoes",
+     "cx": 960,
+     "cy": 1410,
+     "fw": 330,
+     "fh": 150,
+     "z": 4
+    },
+    {
+     "id": "059",
+     "slot": "bag",
+     "cx": 985,
+     "cy": 1120,
+     "fw": 300,
+     "fh": 171,
+     "z": 4
+    },
+    {
+     "id": "037",
+     "slot": "acc2",
+     "cx": 1020,
+     "cy": 800,
+     "fw": 230,
+     "fh": 94,
+     "z": 5
+    }
+   ]
   }
  },
  "items": {
