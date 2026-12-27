@@ -360,6 +360,38 @@
     "Preppy",
     "Casual"
    ]
+  },
+  "006": {
+   "name": "Cap-sleeve T-shirt",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "T-shirt",
+   "color": "Grey",
+   "shade": "light grey marl",
+   "size": "",
+   "details": "Round neck with a wide binding, raglan cut, short cap sleeves",
+   "note": "",
+   "link": "https://www.zara.com/ca/en/double-effect-short-sleeve-t-shirt-p03641157.html?v1=555529506",
+   "id": "006",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Casual",
+    "Sporty"
+   ],
+   "img": "006-tile-my63dyw1.jpg",
+   "cut": "006-cut-my63e05x.webp",
+   "cw": 501,
+   "ch": 708,
+   "hex": "#9B9B9B",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
