@@ -1176,6 +1176,37 @@
     "Office",
     "Minimal"
    ]
+  },
+  "038": {
+   "name": "Black-frame glasses",
+   "brand": "Tiffany & Co.",
+   "cat": "Accessories",
+   "type": "Glasses",
+   "color": "Black",
+   "shade": "black frame, light lenses",
+   "size": "",
+   "details": "Wide temples, model TF4230",
+   "note": "",
+   "link": "",
+   "id": "038",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Minimal"
+   ],
+   "img": "038-tile-my65avyn.jpg",
+   "cut": "038-cut-my65ax0g.webp",
+   "cw": 642,
+   "ch": 270,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
