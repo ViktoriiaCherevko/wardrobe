@@ -477,6 +477,30 @@
    "style": [
     "Casual"
    ]
+  },
+  "010": {
+   "name": "Ribbed top with lace trim",
+   "brand": "Bershka",
+   "cat": "Tops",
+   "type": "Top",
+   "color": "Cream",
+   "shade": "off-white",
+   "size": "",
+   "details": "Deep round neck with lace edging, three-button placket, three-quarter sleeves",
+   "note": "",
+   "link": "https://www.bershka.com/ca/lace-v-neck-long-sleeve-t-shirt-c0p252968189.html",
+   "id": "010",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Romantic"
+   ]
   }
  }
 }
