@@ -218,16 +218,23 @@
    ],
    "more": [
     {
-     "f": "014-photo-my64hnii.jpg",
-     "w": 908,
-     "h": 1270
-    },
-    {
      "f": "014-photo-my64hoo5.jpg",
      "w": 960,
      "h": 1294
+    },
+    {
+     "f": "014-photo-my64jv2q.jpg",
+     "w": 606,
+     "h": 1050
     }
-   ]
+   ],
+   "img": "014-tile-my64jt2u.jpg",
+   "cut": "014-cut-my64ju6n.webp",
+   "cw": 378,
+   "ch": 653,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "M01": {
    "name": "crocs",
