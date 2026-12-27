@@ -298,6 +298,48 @@
      "z": 5
     }
    ]
+  },
+  "L10": {
+   "id": "L10",
+   "when": "Cool day",
+   "title": "Beige sweater, black jeans and biker jacket",
+   "note": "The cropped sweater shows off the high waist of the jeans. The biker jacket is the same length, so the silhouette stays neat.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "031",
+     "slot": "layer",
+     "cx": 894,
+     "cy": 367,
+     "fw": 548,
+     "z": 3
+    },
+    {
+     "id": "005",
+     "slot": "top",
+     "cx": 278,
+     "cy": 377,
+     "fw": 479,
+     "z": 3
+    },
+    {
+     "id": "018",
+     "slot": "bottom",
+     "cx": 683,
+     "cy": 1129,
+     "fw": 620,
+     "z": 2
+    },
+    {
+     "id": "049",
+     "slot": "shoes",
+     "cx": 181,
+     "cy": 993,
+     "fw": 330,
+     "z": 4
+    }
+   ]
   }
  },
  "items": {
