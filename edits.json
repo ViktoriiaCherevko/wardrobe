@@ -643,6 +643,28 @@
     "Dressy",
     "Minimal"
    ]
+  },
+  "029": {
+   "name": "Wrap blouse with belt",
+   "brand": "",
+   "cat": "Tops",
+   "type": "Blouse",
+   "color": "Cream",
+   "shade": "cream",
+   "size": "",
+   "details": "Wrap V-neck, wide belt with a buckle",
+   "note": "",
+   "link": "https://www.zara.com/ca/en/buckle-belt-top-p01478139.html",
+   "id": "029",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer"
+   ],
+   "style": [
+    "Romantic",
+    "Dressy"
+   ]
   }
  }
 }
