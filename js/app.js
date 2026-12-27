@@ -1,8 +1,8 @@
 // My Wardrobe: the catalogue, the outfit boards and the editors.
 //   data/items.json, data/looks.json   the base catalogue, published with the site
 //   github.js                          the owner's own edits and photos, saved to the repository
-import * as gh from "./github.js";
-import { loadImg, scaled, blobOf, cutOut, tileOf } from "./photo.js";
+import * as gh from "./github.js?v=4";
+import { loadImg, scaled, blobOf, cutOut, tileOf, isCutout } from "./photo.js?v=4";
 
 const $ = (id) => document.getElementById(id);
 
@@ -548,7 +548,7 @@ function pickLookPhoto(e) {
   const f = e.target.files && e.target.files[0];
   e.target.value = "";
   if (!f) return;
-  loadImg(f).then((im) => blobOf(scaled(im, 1400), "image/jpeg", 0.86))
+  loadImg(f).then((im) => blobOf(scaled(im, 1400, true), "image/jpeg", 0.86))
     .then((b) => openEditor(null, { blob: b, url: URL.createObjectURL(b) }))
     .catch(() => { $("sync").textContent = "Couldn't read that photo. Try a JPEG or PNG."; });
 }
@@ -615,7 +615,7 @@ async function pickMore(e) {
   for (const file of files) {
     if (fm.more.length + fm.add.length >= MAX_MORE) { fm.warn = true; note("An item can have up to " + MAX_MORE + " more photos."); break; }
     try {
-      const cv = scaled(await loadImg(file), 1400), blob = await blobOf(cv, "image/jpeg", 0.86);
+      const cv = scaled(await loadImg(file), 1400, true), blob = await blobOf(cv, "image/jpeg", 0.86);
       fm.add.push({ blob: blob, url: URL.createObjectURL(blob), w: cv.width, h: cv.height });
     } catch (err) { fm.warn = true; note("Couldn't read one of the photos. Try a JPEG or PNG."); }
   }
@@ -623,10 +623,11 @@ async function pickMore(e) {
 }
 function prepPhoto() {
   if (!fm || !fm.im) return;
-  const want = $("i-cut").checked, c = want ? cutOut(fm.im) : null;
+  const ready = isCutout(fm.im), want = $("i-cut").checked, c = (want || ready) ? cutOut(fm.im) : null;
   fm.tile = tileOf(fm.im); fm.whole = !c; fm.cutCv = c ? c.cv : scaled(fm.im, 760); fm.hex = c ? c.hex : "";
   $("i-prev").replaceChildren(fm.cutCv);
-  note(c ? "Background removed. If it looks wrong, untick the box to use the whole photo."
+  note(c && ready ? "This photo already has a transparent background, so it is used as it is."
+    : c ? "Background removed. If it looks wrong, untick the box to use the whole photo."
     : want ? "Couldn't remove the background, so collages will show the whole photo. A plain, light background works best."
     : "Collages will show the whole photo.");
 }
