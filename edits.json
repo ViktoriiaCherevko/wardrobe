@@ -204,7 +204,30 @@
    "note": "There is a second pair of black jeans, H&M: No. 034",
    "shade": "black, slightly washed",
    "size": "EUR 38",
-   "type": "Jeans"
+   "type": "Jeans",
+   "link": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Basics",
+    "Casual"
+   ],
+   "more": [
+    {
+     "f": "014-photo-my64hnii.jpg",
+     "w": 908,
+     "h": 1270
+    },
+    {
+     "f": "014-photo-my64hoo5.jpg",
+     "w": 960,
+     "h": 1294
+    }
+   ]
   },
   "M01": {
    "name": "crocs",
