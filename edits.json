@@ -1230,6 +1230,29 @@
    "style": [
     "Romantic"
    ]
+  },
+  "023": {
+   "name": "Satin shorts with lace",
+   "brand": "H&M",
+   "cat": "Lingerie",
+   "type": "Sleep shorts",
+   "color": "Cream",
+   "shade": "cream",
+   "size": "",
+   "details": "Elastic waist with a tie, lace inserts at the hem",
+   "note": "",
+   "link": "https://www2.hm.com/en_au/productpage.1334046006.html",
+   "id": "023",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Romantic"
+   ]
   }
  }
 }
