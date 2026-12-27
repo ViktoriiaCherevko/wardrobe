@@ -1590,6 +1590,36 @@
    "hex": "#FBFAF7",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M04": {
+   "name": "Run Star Hike Canvas Platform",
+   "brand": "Converse",
+   "cat": "Shoes",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://converse.ca/products/run-star-hike-canvas-platform-unisex-hi-top-shoe-166800c-001?variant=46252806275258&country=CA&currency=CAD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_source=google&utm_medium=cpc&utm_campaign=24186995647&utm_content=200203796592&utm_term=shopify_ZZ_8470218145978_46252806275258&gad_source=1&gad_campaignid=24186995647&gclid=Cj0KCQiAi8PZBhDKARIsAMAwa62lE3omFapMlP5NnH4VR8Z85AUy2MN5deHe0foW9_LjRsguUsdxXX0aAkt8EALw_wcB&_su_rec=jijsy7TpJqUsSdstuclkpYPiKB6ZXkqbjzu41F97go-JTj2sHcoqRwSB18Rw36yX9D0Z8SaSaxfszhSjO2_dRlUGrYnfX",
+   "id": "M04",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-27",
+   "img": "M04-tile-my67dpnn.jpg",
+   "cut": "M04-cut-my67drcn.png",
+   "cw": 619,
+   "ch": 457,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
