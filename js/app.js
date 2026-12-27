@@ -1,8 +1,8 @@
 // My Wardrobe: the catalogue, the outfit boards and the editors.
 //   data/items.json, data/looks.json   the base catalogue, published with the site
 //   github.js                          the owner's own edits and photos, saved to the repository
-import * as gh from "./github.js?v=4";
-import { loadImg, scaled, blobOf, cutOut, tileOf, isCutout } from "./photo.js?v=4";
+import * as gh from "./github.js?v=5";
+import { loadImg, scaled, blobOf, cutOut, tileOf, isCutout } from "./photo.js?v=5";
 
 const $ = (id) => document.getElementById(id);
 
@@ -91,7 +91,12 @@ function layout(lk) {   // resolved placement of every drawable piece: centre, w
     const it = byId[p.id], s = SLOTS[p.slot] || SLOTS.top;
     if (!it || !it.cw) return;
     const cx = p.cx != null ? p.cx : (solo && p.slot === "top" ? 560 : s[0]), cy = p.cy != null ? p.cy : s[1];
-    const k = p.fw ? p.fw / it.cw : Math.min((p.w || s[2]) / it.cw, (p.h || s[3]) / it.ch);
+    let k;
+    if (p.fw && p.fh) k = Math.min(p.fw / it.cw, p.fh / it.ch);   // the saved box: if the item's photo was replaced, the new one is fitted inside it
+    else if (p.fw) {                                               // saved before heights were kept
+      k = p.fw / it.cw;
+      if (it.ch * k > s[3] * 1.25) k = Math.min(s[2] / it.cw, s[3] / it.ch);   // a photo replaced by a tighter cut-out would come out far too tall
+    } else k = Math.min((p.w || s[2]) / it.cw, (p.h || s[3]) / it.ch);
     out.push({ id: p.id, slot: p.slot, cx: cx, cy: cy, fw: it.cw * k, z: p.z || s[4] });
   });
   return out;
@@ -444,25 +449,47 @@ function drawStage() {
     pi.src = ed.photo; pi.alt = "Your photo";
     sh.appendChild(pi); stage.appendChild(sh);
   } else {
-    const box = el("div", "canvas edit");
+    const box = el("div", "canvas edit"), grip = el("button", "grip"), ims = [];
+    const setGrip = () => {   // the round handle sits on the selected piece's lower right corner, kept inside the board
+      const q = ed.parts[ed.sel];
+      grip.hidden = !q || q.flat;
+      if (grip.hidden) return;
+      const it = byId[q.id], h = q.fw * it.ch / it.cw;
+      grip.style.left = Math.max(4, Math.min(96, (q.cx + q.fw / 2) / 12)) + "%";
+      grip.style.top = Math.max(3, Math.min(97, (q.cy + h / 2) / 16)) + "%";
+    };
+    grip.type = "button"; grip.setAttribute("aria-label", "Drag to resize the selected piece");
+    grip.addEventListener("pointerdown", (e) => {
+      const q = ed.parts[ed.sel], im = ims[ed.sel];
+      if (!q || !im) return;
+      e.preventDefault(); e.stopPropagation();
+      const r = box.getBoundingClientRect(), mx = r.left + q.cx / 1200 * r.width, my = r.top + q.cy / 1600 * r.height;
+      const d0 = Math.max(12, Math.hypot(e.clientX - mx, e.clientY - my)), fw0 = q.fw;
+      try { grip.setPointerCapture(e.pointerId); } catch (err) {}
+      const mv = (ev) => { q.fw = Math.max(60, Math.min(1400, fw0 * Math.hypot(ev.clientX - mx, ev.clientY - my) / d0)); place(im, q); setGrip(); };
+      const up = () => { grip.removeEventListener("pointermove", mv); grip.removeEventListener("pointerup", up); grip.removeEventListener("pointercancel", up); };
+      grip.addEventListener("pointermove", mv); grip.addEventListener("pointerup", up); grip.addEventListener("pointercancel", up);
+    });
     ed.parts.forEach((q, i) => {
       if (q.flat) return;
       const im = new Image();
+      ims[i] = im;
       im.src = cutSrc(byId[q.id]); im.alt = byId[q.id].name; im.draggable = false; place(im, q);
       if (i === ed.sel) im.className = "sel";
       im.addEventListener("pointerdown", (e) => {
         e.preventDefault();
         ed.sel = i;
         const r = box.getBoundingClientRect(), k = 1200 / r.width, x0 = e.clientX, y0 = e.clientY, cx0 = q.cx, cy0 = q.cy;
-        Array.prototype.forEach.call(box.children, (c) => c.classList.toggle("sel", c === im));
-        drawTools();
+        ims.forEach((c) => c.classList.toggle("sel", c === im));
+        drawTools(); setGrip();
         try { im.setPointerCapture(e.pointerId); } catch (err) {}
-        const mv = (ev) => { q.cx = Math.max(0, Math.min(1200, cx0 + (ev.clientX - x0) * k)); q.cy = Math.max(0, Math.min(1600, cy0 + (ev.clientY - y0) * k)); place(im, q); };
+        const mv = (ev) => { q.cx = Math.max(0, Math.min(1200, cx0 + (ev.clientX - x0) * k)); q.cy = Math.max(0, Math.min(1600, cy0 + (ev.clientY - y0) * k)); place(im, q); setGrip(); };
         const up = () => { im.removeEventListener("pointermove", mv); im.removeEventListener("pointerup", up); im.removeEventListener("pointercancel", up); };
         im.addEventListener("pointermove", mv); im.addEventListener("pointerup", up); im.addEventListener("pointercancel", up);
       });
       box.appendChild(im);
     });
+    box.appendChild(grip); setGrip();
     box.addEventListener("pointerdown", (e) => { if (e.target === box && ed.sel >= 0) { ed.sel = -1; drawStage(); } });
     stage.appendChild(box);
   }
@@ -474,7 +501,7 @@ function drawTools() {
   const t = $("e-tools"), q = ed.parts[ed.sel];
   t.replaceChildren();
   if (ed.photo) { say("This is your photo. Below, tag the pieces you're wearing in it."); return; }
-  if (!q) { say(ed.parts.length ? "Tap a piece to move it, resize it or remove it." : "Add pieces from the list below, then arrange them on the board."); return; }
+  if (!q) { say(ed.parts.length ? "Tap a piece to select it. Drag it to move it; drag the round handle at its corner to make it bigger or smaller." : "Add pieces from the list below, then arrange them on the board."); return; }
   const zs = ed.parts.map((p) => p.z || 0);
   t.appendChild(tool("Smaller", () => { q.fw = Math.max(60, q.fw / 1.1); drawStage(); }));
   t.appendChild(tool("Bigger", () => { q.fw = Math.min(1400, q.fw * 1.1); drawStage(); }));
@@ -526,7 +553,7 @@ function saveLook() {
   if (!ed.parts.length) { say("This outfit has no pieces yet. Add at least one."); return; }
   const names = ed.parts.slice(0, 3).map((q) => byId[q.id].name).join(", ");
   const lk = { id: ed.id, when: $("e-when").value.trim(), title: $("e-title").value.trim() || names, note: $("e-note").value.trim(), custom: ed.custom, added: ed.added || today(),
-    items: ed.parts.map((q) => (ed.photo || q.flat) ? { id: q.id, slot: q.slot } : { id: q.id, slot: q.slot, cx: Math.round(q.cx), cy: Math.round(q.cy), fw: Math.round(q.fw), z: q.z }) };
+    items: ed.parts.map((q) => (ed.photo || q.flat) ? { id: q.id, slot: q.slot } : { id: q.id, slot: q.slot, cx: Math.round(q.cx), cy: Math.round(q.cy), fw: Math.round(q.fw), fh: Math.round(q.fw * byId[q.id].ch / byId[q.id].cw), z: q.z }) };
   const done = (pid) => {
     if (pid) lk.pid = pid; else if (ed.path) lk.photo = ed.path;
     saveDoc("looks", lk.id, lk, (ed.isNew ? "Add outfit: " : "Update outfit: ") + lk.title);

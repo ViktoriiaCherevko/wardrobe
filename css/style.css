@@ -190,3 +190,8 @@ dd{margin:0;overflow-wrap:anywhere}
 .thumb{position:relative;width:66px;height:88px;border-radius:8px;overflow:hidden;background:var(--tile)}
 .thumb img{display:block;width:100%;height:100%;object-fit:cover}
 .thumb button{position:absolute;top:3px;right:3px;width:28px;height:28px;padding:0 0 2px;border:0;border-radius:14px;background:rgba(255,255,255,.94);color:#1B1918;box-shadow:0 0 0 1px rgba(27,25,24,.14);font-size:17px;line-height:1;cursor:pointer}
+
+/* ---------- Resize handle on the outfit board ---------- */
+.grip{position:absolute;z-index:60;width:44px;height:44px;margin:-22px 0 0 -22px;padding:0;border:0;background:none;touch-action:none;cursor:nwse-resize}
+.grip::before{content:"";position:absolute;inset:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px #7B2D3B,0 2px 6px rgba(20,16,14,.35)}
+.grip::after{content:"";position:absolute;left:17px;top:17px;width:8px;height:8px;border-right:2px solid #7B2D3B;border-bottom:2px solid #7B2D3B}
