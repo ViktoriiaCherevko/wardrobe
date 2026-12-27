@@ -1105,6 +1105,30 @@
     "Sporty",
     "Casual"
    ]
+  },
+  "057": {
+   "name": "GEL-1130 sneakers",
+   "brand": "ASICS",
+   "cat": "Shoes",
+   "type": "Sneakers",
+   "color": "Cream",
+   "shade": "cream and burgundy",
+   "size": "",
+   "details": "Burgundy overlays, gold-tone details, cream sole",
+   "note": "",
+   "link": "https://stockx.com/asics-gel-1130-cream-oxblood",
+   "id": "057",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Sporty",
+    "Casual"
+   ]
   }
  }
 }
