@@ -382,6 +382,48 @@
      "z": 4
     }
    ]
+  },
+  "L07": {
+   "id": "L07",
+   "when": "Evening",
+   "title": "Black lace-up top and cream barrel pants",
+   "note": "The fitted top balances the voluminous pants, and the open back makes the look evening-ready. The black loafers echo the top.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "018",
+     "slot": "bottom",
+     "cx": 540,
+     "cy": 1110,
+     "fw": 620,
+     "z": 1
+    },
+    {
+     "id": "028",
+     "slot": "top",
+     "cx": 560,
+     "cy": 400,
+     "fw": 317,
+     "z": 3
+    },
+    {
+     "id": "024",
+     "slot": "shoes",
+     "cx": 960,
+     "cy": 1410,
+     "fw": 330,
+     "z": 4
+    },
+    {
+     "id": "040",
+     "slot": "bag",
+     "cx": 966,
+     "cy": 790,
+     "fw": 300,
+     "z": 4
+    }
+   ]
   }
  },
  "items": {
