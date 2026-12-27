@@ -1081,6 +1081,30 @@
    "style": [
     "Casual"
    ]
+  },
+  "049": {
+   "name": "Sneakers with silver overlays",
+   "brand": "Nike",
+   "cat": "Shoes",
+   "type": "Sneakers",
+   "color": "Cream",
+   "shade": "cream and silver",
+   "size": "",
+   "details": "Silver overlays, air unit in the heel",
+   "note": "",
+   "link": "https://www.nike.com/ca/t/air-max-moto-2k-womens-shoes-with-reflective-design-accents-EWlo1pQY/HQ2056-108?nikegos=true&cp=72930447359_search_--g-24005236761-201928683047--c-00198967052283&dplnk=member&gclsrc=aw.ds&gad_source=1&gad_campaignid=24005236761&gbraid=0AAAAADy86kN1wp2OecD1Qxh_WLhZ-3YJ2&gclid=Cj0KCQiAi8PZBhDKARIsAMAwa60nvCBjYDkrDmPW2aapE6uP7UafBW220v_HMAIRECU1Xlf2nipws1QaAqIDEALw_wcB",
+   "id": "049",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Sporty",
+    "Casual"
+   ]
   }
  }
 }
