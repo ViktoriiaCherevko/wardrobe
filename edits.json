@@ -2231,16 +2231,16 @@
    "photo": "Your photo"
   },
   "M15": {
-   "name": "bra",
-   "brand": "",
+   "name": "Triangel-BH Tiziana aus Seide und Spitze",
+   "brand": "intimissimi",
    "cat": "Lingerie",
    "type": "",
-   "color": "Black",
+   "color": "Beige",
    "shade": "",
    "size": "",
    "details": "",
    "note": "",
-   "link": "",
+   "link": "https://www.intimissimi.com/ua/product/%D0%B1%D1%8E%D1%81%D1%82%D0%B3%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80-%D1%82%D1%80%D0%B8%D0%BA%D1%83%D1%82%D0%BD%D0%B8%D0%BA_tiziana_%D0%B7_%D1%88%D0%B5%D0%BB%D0%BA%D0%B0_%D1%96_%D0%BC%D0%B5%D1%80%D0%B5%D0%B6%D0%B8%D0%B2%D0%BE-RIS92T_color_2127.html?dwvar_RIS92T__color__2127_Z_COL_INTD=2127",
    "id": "M15",
    "ask": "",
    "season": [
@@ -2256,7 +2256,7 @@
    "cut": "M15-cut-my6kdd3t.webp",
    "cw": 745,
    "ch": 576,
-   "hex": "#1F1F20",
+   "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
   }
