@@ -2835,6 +2835,36 @@
    "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M19": {
+   "name": "CROPPED FAUX FUR COAT",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "",
+   "color": "Beige",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.zara.com/ca/en/cropped-faux-fur-coat-p01255716.html?v1=618171051",
+   "id": "M19",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-28",
+   "img": "M19-tile-my7t5k6q.jpg",
+   "cut": "M19-cut-my7t5lsf.png",
+   "cw": 490,
+   "ch": 562,
+   "hex": "#D2BC9E",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
