@@ -169,9 +169,12 @@
    "when": "How you wear it"
   },
   "Y05": {
-   "added": "2026-12-26",
-   "custom": false,
    "id": "Y05",
+   "when": "How you wear it",
+   "title": "Lace blouse and black jeans",
+   "note": "",
+   "custom": false,
+   "added": "2026-12-26",
    "items": [
     {
      "id": "005",
@@ -180,12 +183,13 @@
     {
      "id": "034",
      "slot": "bottom"
+    },
+    {
+     "id": "M15",
+     "slot": "top"
     }
    ],
-   "note": "",
-   "photo": "img/y05.jpg",
-   "title": "Lace blouse and black jeans",
-   "when": "How you wear it"
+   "photo": "img/y05.jpg"
   },
   "Umy62dvz3": {
    "id": "Umy62dvz3",
