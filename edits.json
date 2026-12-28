@@ -2085,6 +2085,36 @@
    "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M11": {
+   "name": "Bandeau bra",
+   "brand": "MAISON LEJABY",
+   "cat": "Lingerie",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "CA 32D (EU 70D)",
+   "details": "",
+   "note": "",
+   "link": "https://www.glamuse.com/ca/en/maison-lejaby-nufit-bandeau-bra-black-p-248485.html",
+   "id": "M11",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-28",
+   "img": "M11-tile-my6jjyam.jpg",
+   "cut": "M11-cut-my6jjzk5.webp",
+   "cw": 658,
+   "ch": 557,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
