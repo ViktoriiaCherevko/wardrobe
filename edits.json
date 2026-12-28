@@ -2175,6 +2175,36 @@
    "hex": "#E8A7BC",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M14": {
+   "name": "Simone Pérèle Essentiel Wireless triangle bra",
+   "brand": "Simone Pérèle",
+   "cat": "Lingerie",
+   "type": "",
+   "color": "Beige",
+   "shade": "",
+   "size": "32D",
+   "details": "",
+   "note": "",
+   "link": "https://www.glamuse.com/ca/en/simone-perele-essentiel-wireless-triangle-bra-peau-rosee-p-653533.html",
+   "id": "M14",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-28",
+   "img": "M14-tile-my6jxx4u.jpg",
+   "cut": "M14-cut-my6jxy83.webp",
+   "cw": 522,
+   "ch": 490,
+   "hex": "#D2BC9E",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
