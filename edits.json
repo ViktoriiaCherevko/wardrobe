@@ -1746,7 +1746,14 @@
    "style": [
     "Office",
     "Minimal"
-   ]
+   ],
+   "img": "051-tile-my7mngzl.jpg",
+   "cut": "051-cut-my7mni10.webp",
+   "cw": 560,
+   "ch": 750,
+   "hex": "#EDE4D1",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "054": {
    "name": "Striped halter waistcoat",
