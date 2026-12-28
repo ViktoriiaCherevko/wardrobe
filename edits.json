@@ -980,6 +980,61 @@
      "z": 1
     }
    ]
+  },
+  "L06": {
+   "id": "L06",
+   "when": "Office",
+   "title": "Blue trousers, cream polo and grey cardigan",
+   "note": "Tuck the polo into the trousers so the pleats show. The cream loafers continue the light palette and lengthen the silhouette.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "017",
+     "slot": "bottom",
+     "cx": 540,
+     "cy": 1110,
+     "fw": 387,
+     "fh": 960,
+     "z": 1
+    },
+    {
+     "id": "021",
+     "slot": "layer",
+     "cx": 889,
+     "cy": 647,
+     "fw": 558,
+     "fh": 640,
+     "z": 2
+    },
+    {
+     "id": "026",
+     "slot": "layer",
+     "cx": 255,
+     "cy": 622,
+     "fw": 407,
+     "fh": 640,
+     "z": 3
+    },
+    {
+     "id": "M10",
+     "slot": "shoes",
+     "cx": 972,
+     "cy": 1469,
+     "fw": 330,
+     "fh": 174,
+     "z": 4
+    },
+    {
+     "id": "038",
+     "slot": "acc2",
+     "cx": 948,
+     "cy": 1005,
+     "fw": 170,
+     "fh": 71,
+     "z": 5
+    }
+   ]
   }
  },
  "items": {
