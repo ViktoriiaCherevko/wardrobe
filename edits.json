@@ -3052,6 +3052,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M23": {
+   "name": "Macbook Case Wool",
+   "brand": "Wool Felt",
+   "cat": "Bags",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.etsy.com/ca/listing/207100027/1315-16macbook-case-wool-felt-laptop",
+   "id": "M23",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M23-tile-my7x3m6f.jpg",
+   "cut": "M23-cut-my7x3o0m.webp",
+   "cw": 740,
+   "ch": 506,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
