@@ -2268,6 +2268,36 @@
    "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M16": {
+   "name": "Bodysuit",
+   "brand": "Skims",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://skims.com/en-ca/products/skims-body-underwire-thong-bodysuit-ivory",
+   "id": "M16",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-28",
+   "img": "M16-tile-my6lyacm.jpg",
+   "cut": "M16-cut-my6lybpo.png",
+   "cw": 322,
+   "ch": 687,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
