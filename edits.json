@@ -916,6 +916,70 @@
      "z": 5
     }
    ]
+  },
+  "L08": {
+   "id": "L08",
+   "when": "Everyday",
+   "title": "White T-shirt, organza shirt and black jeans",
+   "note": "Wear the organza shirt open over the T-shirt, like a light jacket. The ties can hang loose.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "024",
+     "slot": "shoes",
+     "cx": 992,
+     "cy": 1475,
+     "fw": 330,
+     "fh": 111,
+     "z": 4
+    },
+    {
+     "id": "037",
+     "slot": "acc2",
+     "cx": 930,
+     "cy": 871,
+     "fw": 170,
+     "fh": 69,
+     "z": 5
+    },
+    {
+     "id": "040",
+     "slot": "bag",
+     "cx": 989,
+     "cy": 1151,
+     "fw": 300,
+     "fh": 220,
+     "z": 4
+    },
+    {
+     "id": "043",
+     "slot": "top",
+     "cx": 244,
+     "cy": 429,
+     "fw": 390,
+     "fh": 707,
+     "z": 3
+    },
+    {
+     "id": "045",
+     "slot": "layer",
+     "cx": 892,
+     "cy": 397,
+     "fw": 620,
+     "fh": 721,
+     "z": 2
+    },
+    {
+     "id": "018",
+     "slot": "bottom",
+     "cx": 540,
+     "cy": 1110,
+     "fw": 417,
+     "fh": 960,
+     "z": 1
+    }
+   ]
   }
  },
  "items": {
