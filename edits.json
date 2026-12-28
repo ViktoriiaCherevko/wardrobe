@@ -2865,6 +2865,36 @@
    "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M20": {
+   "name": "Long-sleeve bodysuit with a round neckline",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.zara.com/ca/en/long-sleeve-bodysuit-p03641855.html?v1=564200143&gtin=8447741065226&gmn=844523417-53QYMTA",
+   "id": "M20",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-28",
+   "img": "M20-tile-my7t7w66.jpg",
+   "cut": "M20-cut-my7t7xrh.png",
+   "cw": 456,
+   "ch": 591,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
