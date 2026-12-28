@@ -1112,6 +1112,52 @@
      "z": 5
     }
    ]
+  },
+  "L01": {
+   "id": "L01",
+   "when": "Everyday",
+   "title": "Grey cardigan, cream top and black jeans",
+   "note": "Tuck the top into the jeans and leave the cardigan open. The grey softens the contrast between black and cream.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "014",
+     "slot": "bottom",
+     "cx": 540,
+     "cy": 1110,
+     "fw": 556,
+     "fh": 960,
+     "z": 1
+    },
+    {
+     "id": "003",
+     "slot": "layer",
+     "cx": 800,
+     "cy": 430,
+     "fw": 504,
+     "fh": 640,
+     "z": 2
+    },
+    {
+     "id": "024",
+     "slot": "shoes",
+     "cx": 960,
+     "cy": 1410,
+     "fw": 330,
+     "fh": 111,
+     "z": 4
+    },
+    {
+     "id": "004",
+     "slot": "layer",
+     "cx": 238,
+     "cy": 390,
+     "fw": 482,
+     "fh": 640,
+     "z": 3
+    }
+   ]
   }
  },
  "items": {
