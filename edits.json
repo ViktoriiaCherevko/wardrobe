@@ -83,9 +83,12 @@
    "photo": "img/y01.jpg"
   },
   "Y02": {
-   "added": "2026-12-26",
-   "custom": false,
    "id": "Y02",
+   "when": "How you wear it",
+   "title": "Lace bodysuit and black jeans",
+   "note": "",
+   "custom": false,
+   "added": "2026-12-26",
    "items": [
     {
      "id": "002",
@@ -94,12 +97,13 @@
     {
      "id": "034",
      "slot": "bottom"
+    },
+    {
+     "id": "038",
+     "slot": "acc2"
     }
    ],
-   "note": "",
-   "photo": "img/y02.jpg",
-   "title": "Lace bodysuit and black jeans",
-   "when": "How you wear it"
+   "photo": "img/y02.jpg"
   },
   "Y03": {
    "added": "2026-12-26",
