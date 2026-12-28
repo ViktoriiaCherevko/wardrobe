@@ -1522,7 +1522,14 @@
    "style": [
     "Romantic",
     "Dressy"
-   ]
+   ],
+   "img": "016-tile-my7mn120.jpg",
+   "cut": "016-cut-my7mn261.webp",
+   "cw": 607,
+   "ch": 750,
+   "hex": "#EDE4D1",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "021": {
    "name": "Crew-neck cardigan",
