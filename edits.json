@@ -2610,7 +2610,7 @@
    "brand": "Under Armour",
    "cat": "Shoes",
    "type": "",
-   "color": "Black",
+   "color": "White",
    "shade": "",
    "size": "",
    "details": "",
@@ -2631,7 +2631,7 @@
    "cut": "M09-cut-my67ldtp.png",
    "cw": 584,
    "ch": 258,
-   "hex": "#1F1F20",
+   "hex": "#FBFAF7",
    "nophoto": false,
    "photo": "Your photo"
   },
