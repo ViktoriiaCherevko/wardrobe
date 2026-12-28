@@ -2115,6 +2115,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M12": {
+   "name": "Chantelle Easy Feel Norah Padded bandeau bra",
+   "brand": "Chantelle Easy",
+   "cat": "Lingerie",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "CA 32D (EU 70D)",
+   "details": "",
+   "note": "",
+   "link": "https://www.glamuse.com/ca/en/chantelle-easy-feel-norah-padded-bandeau-bra-black-p-684453.html",
+   "id": "M12",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-28",
+   "img": "M12-tile-my6jlkqa.jpg",
+   "cut": "M12-cut-my6jllvd.webp",
+   "cw": 643,
+   "ch": 572,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
