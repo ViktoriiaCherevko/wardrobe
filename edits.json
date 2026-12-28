@@ -2399,6 +2399,43 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "047": {
+   "name": "Oversized twill blazer",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "Blazer",
+   "color": "Beige",
+   "shade": "light beige",
+   "size": "",
+   "details": "Single button, flap pockets",
+   "note": "",
+   "link": "",
+   "id": "047",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall"
+   ],
+   "style": [
+    "Office",
+    "Minimal"
+   ],
+   "img": "047-tile-my6m5vd7.jpg",
+   "cut": "047-cut-my6m5wy9.png",
+   "cw": 524,
+   "ch": 589,
+   "hex": "#D2BC9E",
+   "nophoto": false,
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "047-photo-my6m5y72.jpg",
+     "w": 932,
+     "h": 1267
+    }
+   ]
   }
  }
 }
