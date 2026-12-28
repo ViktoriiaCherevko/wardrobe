@@ -1035,6 +1035,52 @@
      "z": 5
     }
    ]
+  },
+  "L05": {
+   "id": "L05",
+   "when": "Walk",
+   "title": "Blue Jordan sweatpants, grey T-shirt and cardigan",
+   "note": "The whole palette is cool and light, so the sweatpants look put together. The cardigan can stay unbuttoned.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "013",
+     "slot": "bottom",
+     "cx": 540,
+     "cy": 1110,
+     "fw": 620,
+     "fh": 906,
+     "z": 1
+    },
+    {
+     "id": "006",
+     "slot": "top",
+     "cx": 274,
+     "cy": 366,
+     "fw": 410,
+     "fh": 580,
+     "z": 3
+    },
+    {
+     "id": "055",
+     "slot": "layer",
+     "cx": 863,
+     "cy": 455,
+     "fw": 486,
+     "fh": 640,
+     "z": 2
+    },
+    {
+     "id": "060",
+     "slot": "shoes",
+     "cx": 927,
+     "cy": 1415,
+     "fw": 338,
+     "fh": 250,
+     "z": 5
+    }
+   ]
   }
  },
  "items": {
