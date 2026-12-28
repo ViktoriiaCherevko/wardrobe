@@ -2116,7 +2116,14 @@
    "style": [
     "Minimal",
     "Dressy"
-   ]
+   ],
+   "img": "053-tile-my7wtga9.jpg",
+   "cut": "053-cut-my7wthg6.webp",
+   "cw": 429,
+   "ch": 708,
+   "hex": "#FBFAF7",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "052": {
    "name": "Corset mini dress",
