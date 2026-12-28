@@ -792,6 +792,61 @@
      "z": 4
     }
    ]
+  },
+  "L16": {
+   "id": "L16",
+   "when": "Cool day",
+   "title": "Floral dress, black blazer and loafers",
+   "note": "An oversized blazer over the light dress carries it into cooler weather.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "045",
+     "slot": "layer",
+     "cx": 776,
+     "cy": 572,
+     "fw": 682,
+     "fh": 793,
+     "z": 2
+    },
+    {
+     "id": "024",
+     "slot": "shoes",
+     "cx": 960,
+     "cy": 1410,
+     "fw": 330,
+     "fh": 111,
+     "z": 4
+    },
+    {
+     "id": "059",
+     "slot": "bag",
+     "cx": 866,
+     "cy": 1153,
+     "fw": 300,
+     "fh": 171,
+     "z": 4
+    },
+    {
+     "id": "023",
+     "slot": "top",
+     "cx": 331,
+     "cy": 1080,
+     "fw": 540,
+     "fh": 412,
+     "z": 3
+    },
+    {
+     "id": "M15",
+     "slot": "layer",
+     "cx": 312,
+     "cy": 428,
+     "fw": 411,
+     "fh": 318,
+     "z": 3
+    }
+   ]
   }
  },
  "items": {
