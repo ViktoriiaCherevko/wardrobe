@@ -2229,6 +2229,36 @@
    "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M15": {
+   "name": "bra",
+   "brand": "",
+   "cat": "Lingerie",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M15",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-28",
+   "img": "M15-tile-my6kdc0j.jpg",
+   "cut": "M15-cut-my6kdd3t.webp",
+   "cw": 745,
+   "ch": 576,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
