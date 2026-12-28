@@ -2145,6 +2145,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M13": {
+   "name": "Pink ZebraPrint Mesh Underwire Bra",
+   "brand": "",
+   "cat": "Lingerie",
+   "type": "",
+   "color": "Pink",
+   "shade": "",
+   "size": "32 D",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M13",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-28",
+   "img": "M13-tile-my6jvmyf.jpg",
+   "cut": "M13-cut-my6jvo4w.webp",
+   "cw": 716,
+   "ch": 733,
+   "hex": "#E8A7BC",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
