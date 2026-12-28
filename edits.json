@@ -2310,7 +2310,14 @@
      "w": 933,
      "h": 1400
     }
-   ]
+   ],
+   "img": "032-tile-my7nb30t.jpg",
+   "cut": "032-cut-my7nb4e3.webp",
+   "cw": 548,
+   "ch": 733,
+   "hex": "#EDE4D1",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "M03": {
    "name": "Nike Air Max Moto 2K",
