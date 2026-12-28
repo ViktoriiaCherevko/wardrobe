@@ -2580,7 +2580,7 @@
    "brand": "Adidas",
    "cat": "Shoes",
    "type": "",
-   "color": "Black",
+   "color": "White",
    "shade": "",
    "size": "",
    "details": "",
@@ -2601,7 +2601,7 @@
    "cut": "M08-cut-my67kf2g.png",
    "cw": 370,
    "ch": 164,
-   "hex": "#1F1F20",
+   "hex": "#FBFAF7",
    "nophoto": false,
    "photo": "Your photo"
   },
