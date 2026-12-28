@@ -2950,6 +2950,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M21": {
+   "name": "Rhinestone bra",
+   "brand": "mango",
+   "cat": "Lingerie",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M21",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-28",
+   "img": "M21-tile-my7u1ex2.jpg",
+   "cut": "M21-cut-my7u1gco.webp",
+   "cw": 724,
+   "ch": 664,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
