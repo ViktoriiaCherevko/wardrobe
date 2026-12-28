@@ -2998,6 +2998,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M22": {
+   "name": "Oxford Boxy Shirt",
+   "brand": "UNIQLO and JW ANDERSON Collection",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.uniqlo.com/ca/en/products/E484928-000/00?colorDisplayCode=00&sizeDisplayCode=003",
+   "id": "M22",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-28",
+   "img": "M22-tile-my7u9fk9.jpg",
+   "cut": "M22-cut-my7u9gx4.webp",
+   "cw": 640,
+   "ch": 709,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
