@@ -1158,6 +1158,61 @@
      "z": 3
     }
    ]
+  },
+  "Umy7tzbv2": {
+   "id": "Umy7tzbv2",
+   "when": "",
+   "title": "CROPPED FAUX FUR COAT, Long-sleeve bodysuit with a round neckline, High-rise wide-leg jeans",
+   "note": "",
+   "custom": true,
+   "added": "2026-12-28",
+   "items": [
+    {
+     "id": "M19",
+     "slot": "layer",
+     "cx": 892,
+     "cy": 452,
+     "fw": 600,
+     "fh": 576,
+     "z": 2
+    },
+    {
+     "id": "M20",
+     "slot": "top",
+     "cx": 274,
+     "cy": 451,
+     "fw": 399,
+     "fh": 467,
+     "z": 3
+    },
+    {
+     "id": "014",
+     "slot": "bottom",
+     "cx": 540,
+     "cy": 1110,
+     "fw": 556,
+     "fh": 960,
+     "z": 1
+    },
+    {
+     "id": "037",
+     "slot": "acc2",
+     "cx": 1020,
+     "cy": 770,
+     "fw": 170,
+     "fh": 69,
+     "z": 5
+    },
+    {
+     "id": "059",
+     "slot": "bag",
+     "cx": 985,
+     "cy": 1010,
+     "fw": 300,
+     "fh": 171,
+     "z": 4
+    }
+   ]
   }
  },
  "items": {
