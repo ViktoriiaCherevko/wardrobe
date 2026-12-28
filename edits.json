@@ -1318,7 +1318,14 @@
    "style": [
     "Preppy",
     "Casual"
-   ]
+   ],
+   "img": "004-tile-my7msnqh.jpg",
+   "cut": "004-cut-my7msp2x.webp",
+   "cw": 542,
+   "ch": 720,
+   "hex": "#D2BC9E",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "006": {
    "name": "Cap-sleeve T-shirt",
