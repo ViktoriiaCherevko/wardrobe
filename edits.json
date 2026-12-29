@@ -3736,6 +3736,43 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M36": {
+   "name": "PUFFTECH QUILTED JACKET (WARM PADDED)",
+   "brand": "uniqlo",
+   "cat": "Outerwear",
+   "type": "",
+   "color": "Cream",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.uniqlo.com/ca/en/products/E450314-000/00?colorDisplayCode=01&sizeDisplayCode=003",
+   "id": "M36",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M36-tile-my96fs3a.jpg",
+   "cut": "M36-cut-my96ftau.webp",
+   "cw": 356,
+   "ch": 375,
+   "hex": "#EDE4D1",
+   "nophoto": false,
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M36-photo-my96fu8h.jpg",
+     "w": 580,
+     "h": 784
+    }
+   ]
   }
  }
 }
