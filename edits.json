@@ -3773,6 +3773,36 @@
      "h": 784
     }
    ]
+  },
+  "M37": {
+   "name": "ULTRA LIGHT DOWN COMPACT JACKET",
+   "brand": "uniqlo",
+   "cat": "Outerwear",
+   "type": "",
+   "color": "Khaki",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.uniqlo.com/ca/en/products/E429456-000/00?colorDisplayCode=09&sizeDisplayCode=001",
+   "id": "M37",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M37-tile-my96her5.jpg",
+   "cut": "M37-cut-my96hg0l.webp",
+   "cw": 512,
+   "ch": 656,
+   "hex": "#77754F",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
