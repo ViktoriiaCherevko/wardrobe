@@ -1275,6 +1275,61 @@
      "z": 4
     }
    ]
+  },
+  "L15": {
+   "id": "L15",
+   "when": "Summer",
+   "title": "White dress, linen shirt and high-tops",
+   "note": "Throw the shirt on open instead of a jacket. The high-tops turn the dressy dress into a daytime look.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "052",
+     "slot": "dress",
+     "cx": 420,
+     "cy": 900,
+     "fw": 641,
+     "fh": 900,
+     "z": 1
+    },
+    {
+     "id": "046",
+     "slot": "layer",
+     "cx": 800,
+     "cy": 480,
+     "fw": 548,
+     "fh": 640,
+     "z": 2
+    },
+    {
+     "id": "048",
+     "slot": "shoes",
+     "cx": 960,
+     "cy": 1410,
+     "fw": 330,
+     "fh": 203,
+     "z": 4
+    },
+    {
+     "id": "040",
+     "slot": "bag",
+     "cx": 977,
+     "cy": 1129,
+     "fw": 300,
+     "fh": 220,
+     "z": 4
+    },
+    {
+     "id": "M24",
+     "slot": "acc2",
+     "cx": 859,
+     "cy": 923,
+     "fw": 170,
+     "fh": 63,
+     "z": 5
+    }
+   ]
   }
  },
  "items": {
