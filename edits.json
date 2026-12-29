@@ -115,9 +115,12 @@
    "photo": "img/y02.jpg"
   },
   "Y03": {
-   "added": "2026-12-26",
-   "custom": false,
    "id": "Y03",
+   "when": "How you wear it",
+   "title": "Black top and cream pants",
+   "note": "",
+   "custom": false,
+   "added": "2026-12-26",
    "items": [
     {
      "id": "018",
@@ -126,12 +129,17 @@
     {
      "id": "058",
      "slot": "top"
+    },
+    {
+     "id": "040",
+     "slot": "bag"
+    },
+    {
+     "id": "038",
+     "slot": "acc2"
     }
    ],
-   "note": "",
-   "photo": "img/y03.jpg",
-   "title": "Black top and cream pants",
-   "when": "How you wear it"
+   "photo": "img/y03.jpg"
   },
   "Y04": {
    "added": "2026-12-26",
@@ -1347,7 +1355,7 @@
      "slot": "acc2",
      "cx": 859,
      "cy": 923,
-     "fw": 170,
+     "fw": 169,
      "fh": 63,
      "z": 5
     }
