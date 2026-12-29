@@ -3886,6 +3886,43 @@
      "h": 1284
     }
    ]
+  },
+  "M40": {
+   "name": "Arch Support Flip Flops",
+   "brand": "archiesfootwear",
+   "cat": "Shoes",
+   "type": "",
+   "color": "Red",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://ca.archiesfootwear.com/products/classic-flip-flops-coral",
+   "id": "M40",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M40-tile-my97giu6.jpg",
+   "cut": "M40-cut-my97gk8p.webp",
+   "cw": 643,
+   "ch": 473,
+   "hex": "#C4302B",
+   "nophoto": false,
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M40-photo-my97glbc.jpg",
+     "w": 1251,
+     "h": 1400
+    }
+   ]
   }
  }
 }
