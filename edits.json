@@ -3849,6 +3849,43 @@
      "h": 1254
     }
    ]
+  },
+  "M39": {
+   "name": "Technique Poplin Mini Cami Dress",
+   "brand": "aritzia",
+   "cat": "Dresses",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.aritzia.com/en/product/technique-poplin-mini-dress/131090003.html?color=1274",
+   "id": "M39",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M39-tile-my972dmq.jpg",
+   "cut": "M39-cut-my972esi.webp",
+   "cw": 500,
+   "ch": 701,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M39-photo-my972fo4.jpg",
+     "w": 1164,
+     "h": 1284
+    }
+   ]
   }
  }
 }
