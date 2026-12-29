@@ -3378,6 +3378,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M28": {
+   "name": "BUTTER Hold Tight Bra Top",
+   "brand": "aritzia",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.aritzia.com/en/product/butter-hold-tight-bra-top/116677.html?color=14396",
+   "id": "M28",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M28-tile-my916go6.jpg",
+   "cut": "M28-cut-my916hvo.webp",
+   "cw": 652,
+   "ch": 694,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
