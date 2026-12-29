@@ -3628,6 +3628,36 @@
      "h": 1400
     }
    ]
+  },
+  "M33": {
+   "name": "Stanley Cup",
+   "brand": "Stanley Cup",
+   "cat": "Accessories",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M33",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M33-tile-my95ljbj.jpg",
+   "cut": "M33-cut-my95lkf2.webp",
+   "cw": 298,
+   "ch": 654,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
