@@ -1330,6 +1330,61 @@
      "z": 5
     }
    ]
+  },
+  "Umy83bjle": {
+   "id": "Umy83bjle",
+   "when": "",
+   "title": "Pink ZebraPrint Mesh Underwire Bra, Oversized linen shirt, Pleated shorts",
+   "note": "",
+   "custom": true,
+   "added": "2026-12-29",
+   "items": [
+    {
+     "id": "M13",
+     "slot": "top",
+     "cx": 626,
+     "cy": 487,
+     "fw": 312,
+     "fh": 320,
+     "z": 3
+    },
+    {
+     "id": "046",
+     "slot": "layer",
+     "cx": 312,
+     "cy": 470,
+     "fw": 548,
+     "fh": 640,
+     "z": 2
+    },
+    {
+     "id": "042",
+     "slot": "bottom",
+     "cx": 579,
+     "cy": 1032,
+     "fw": 431,
+     "fh": 354,
+     "z": 1
+    },
+    {
+     "id": "038",
+     "slot": "acc2",
+     "cx": 1025,
+     "cy": 496,
+     "fw": 170,
+     "fh": 71,
+     "z": 5
+    },
+    {
+     "id": "M03",
+     "slot": "shoes",
+     "cx": 1026,
+     "cy": 1399,
+     "fw": 330,
+     "fh": 173,
+     "z": 4
+    }
+   ]
   }
  },
  "items": {
