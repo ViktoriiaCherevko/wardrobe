@@ -3923,6 +3923,36 @@
      "h": 1400
     }
    ]
+  },
+  "M41": {
+   "name": "Duet Max Clog",
+   "brand": "Crocs",
+   "cat": "Shoes",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M41",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M41-tile-my97kwnt.jpg",
+   "cut": "M41-cut-my97ky88.png",
+   "cw": 751,
+   "ch": 308,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
