@@ -3438,6 +3438,35 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "026": {
+   "name": "Sheer organza shirt",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "Shirt",
+   "color": "White",
+   "shade": "white, sheer",
+   "size": "",
+   "details": "Opaque collar, placket and cuffs, bandeau top with a pocket underneath, long ties",
+   "note": "",
+   "link": "",
+   "id": "026",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer"
+   ],
+   "style": [
+    "Dressy",
+    "Minimal"
+   ],
+   "img": "026-tile-my92hpah.jpg",
+   "cut": "026-cut-my92hqk1.webp",
+   "cw": 533,
+   "ch": 729,
+   "hex": "#FBFAF7",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
