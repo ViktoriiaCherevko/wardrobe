@@ -3467,6 +3467,36 @@
    "hex": "#FBFAF7",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M30": {
+   "name": "tie",
+   "brand": "",
+   "cat": "Accessories",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M30",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M30-tile-my92mwb9.jpg",
+   "cut": "M30-cut-my92mxmf.webp",
+   "cw": 164,
+   "ch": 702,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
