@@ -3803,6 +3803,36 @@
    "hex": "#77754F",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M38": {
+   "name": "FAUX SUEDE JACKET",
+   "brand": "zara",
+   "cat": "Outerwear",
+   "type": "",
+   "color": "Khaki",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.zara.com/za/en/faux-suede-jacket-p04344655.html",
+   "id": "M38",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M38-tile-my96ugdx.jpg",
+   "cut": "M38-cut-my96ui7c.webp",
+   "cw": 724,
+   "ch": 718,
+   "hex": "#77754F",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
