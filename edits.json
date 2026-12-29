@@ -3091,6 +3091,36 @@
    "hex": "#9B9B9B",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M24": {
+   "name": "glasses",
+   "brand": "",
+   "cat": "Accessories",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M24",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M24-tile-my7y0gp6.jpg",
+   "cut": "M24-cut-my7y0hva.webp",
+   "cw": 739,
+   "ch": 275,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
