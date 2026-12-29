@@ -3591,6 +3591,43 @@
    "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M32": {
+   "name": "Black bodysuit",
+   "brand": "",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M32",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M32-tile-my95f8td.jpg",
+   "cut": "M32-cut-my95f9yl.webp",
+   "cw": 571,
+   "ch": 734,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M32-photo-my95fayx.jpg",
+     "w": 1092,
+     "h": 1400
+    }
+   ]
   }
  }
 }
