@@ -3676,6 +3676,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M34": {
+   "name": "Double-breasted cotton trench coat",
+   "brand": "mango",
+   "cat": "Outerwear",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M34",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M34-tile-my967ivd.jpg",
+   "cut": "M34-cut-my967k53.webp",
+   "cw": 348,
+   "ch": 659,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
