@@ -3506,6 +3506,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M31": {
+   "name": "silk top ecru",
+   "brand": "",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M31",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M31-tile-my94ehru.jpg",
+   "cut": "M31-cut-my94ejb4.webp",
+   "cw": 445,
+   "ch": 719,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
