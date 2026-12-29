@@ -3288,6 +3288,36 @@
    "hex": "#EDE4D1",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M26": {
+   "name": "Wood Bag",
+   "brand": "Figlimon",
+   "cat": "Bags",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M26",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-29",
+   "img": "M26-tile-my86eyx2.jpg",
+   "cut": "M26-cut-my86f0ir.png",
+   "cw": 708,
+   "ch": 501,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
