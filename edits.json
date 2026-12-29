@@ -1515,6 +1515,70 @@
      "z": 3
     }
    ]
+  },
+  "Umy9chw87": {
+   "id": "Umy9chw87",
+   "when": "",
+   "title": "red silk bottoms banana republic, Black Backless Long-Sleeve Bodysuit, Black-frame glasses",
+   "note": "",
+   "custom": true,
+   "added": "2026-12-30",
+   "items": [
+    {
+     "id": "M25",
+     "slot": "bottom",
+     "cx": 546,
+     "cy": 1077,
+     "fw": 321,
+     "fh": 960,
+     "z": 1
+    },
+    {
+     "id": "M32",
+     "slot": "top",
+     "cx": 249,
+     "cy": 346,
+     "fw": 451,
+     "fh": 580,
+     "z": 3
+    },
+    {
+     "id": "038",
+     "slot": "acc2",
+     "cx": 995,
+     "cy": 792,
+     "fw": 314,
+     "fh": 132,
+     "z": 5
+    },
+    {
+     "id": "059",
+     "slot": "bag",
+     "cx": 962,
+     "cy": 1056,
+     "fw": 415,
+     "fh": 236,
+     "z": 4
+    },
+    {
+     "id": "024",
+     "slot": "shoes",
+     "cx": 1014,
+     "cy": 1403,
+     "fw": 330,
+     "fh": 111,
+     "z": 4
+    },
+    {
+     "id": "045",
+     "slot": "layer",
+     "cx": 907,
+     "cy": 341,
+     "fw": 550,
+     "fh": 640,
+     "z": 2
+    }
+   ]
   }
  },
  "items": {
