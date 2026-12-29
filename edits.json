@@ -1433,6 +1433,61 @@
      "z": 4
     }
    ]
+  },
+  "L12": {
+   "id": "L12",
+   "when": "Office",
+   "title": "Houndstooth blazer, white T-shirt and black jeans",
+   "note": "The blazer is the statement piece and the rest stays quiet. The high-tops make the look less formal.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "041",
+     "slot": "layer",
+     "cx": 800,
+     "cy": 430,
+     "fw": 470,
+     "fh": 640,
+     "z": 2
+    },
+    {
+     "id": "027",
+     "slot": "top",
+     "cx": 390,
+     "cy": 400,
+     "fw": 540,
+     "fh": 478,
+     "z": 3
+    },
+    {
+     "id": "059",
+     "slot": "bag",
+     "cx": 985,
+     "cy": 1010,
+     "fw": 300,
+     "fh": 171,
+     "z": 4
+    },
+    {
+     "id": "042",
+     "slot": "bottom",
+     "cx": 563,
+     "cy": 1036,
+     "fw": 620,
+     "fh": 509,
+     "z": 2
+    },
+    {
+     "id": "025",
+     "slot": "shoes",
+     "cx": 1000,
+     "cy": 1450,
+     "fw": 330,
+     "fh": 117,
+     "z": 5
+    }
+   ]
   }
  },
  "items": {
