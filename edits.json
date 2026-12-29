@@ -3832,7 +3832,14 @@
    "ch": 718,
    "hex": "#77754F",
    "nophoto": false,
-   "photo": "Your photo"
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M38-photo-my96ut03.jpg",
+     "w": 1254,
+     "h": 1254
+    }
+   ]
   }
  }
 }
