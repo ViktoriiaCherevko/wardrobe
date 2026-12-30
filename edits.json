@@ -4834,6 +4834,36 @@
    "hex": "#FBFAF7",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M62": {
+   "name": "ColdGear Mock Neck Long Sleeve Base Layer Top",
+   "brand": "Under Armour",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M62",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M62-tile-mya7yet1.jpg",
+   "cut": "M62-cut-mya7yg03.webp",
+   "cw": 584,
+   "ch": 746,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
