@@ -4476,7 +4476,14 @@
    "ch": 727,
    "hex": "#EDE4D1",
    "nophoto": false,
-   "photo": "Your photo"
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M54-photo-mya53gbg.jpg",
+     "w": 583,
+     "h": 1400
+    }
+   ]
   },
   "M55": {
    "name": "Puffer jacket",
