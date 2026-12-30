@@ -4070,16 +4070,16 @@
    "photo": "Your photo"
   },
   "M44": {
-   "name": "top",
-   "brand": "",
+   "name": "Gathered thong body",
+   "brand": "H&M",
    "cat": "Tops",
    "type": "",
-   "color": "Black",
+   "color": "Beige",
    "shade": "",
    "size": "",
    "details": "",
    "note": "",
-   "link": "",
+   "link": "https://www2.hm.com/en_asia1/productpage.1144976009.html",
    "id": "M44",
    "ask": "",
    "season": [
@@ -4095,7 +4095,7 @@
    "cut": "M44-cut-my9jr83r.webp",
    "cw": 336,
    "ch": 746,
-   "hex": "#1F1F20",
+   "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
   }
