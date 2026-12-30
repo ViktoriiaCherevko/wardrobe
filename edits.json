@@ -2326,7 +2326,14 @@
    "style": [
     "Sporty",
     "Casual"
-   ]
+   ],
+   "img": "012-tile-mya5x6bx.jpg",
+   "cut": "012-cut-mya5x7l1.webp",
+   "cw": 310,
+   "ch": 736,
+   "hex": "#9CC4E4",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "013": {
    "name": "Wide-leg sweatpants with pleats",
