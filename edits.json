@@ -4894,6 +4894,48 @@
    "hex": "#EDE4D1",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M64": {
+   "name": "Top",
+   "brand": "",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M64",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M64-tile-mya8dcz4.jpg",
+   "cut": "M64-cut-mya8de5w.webp",
+   "cw": 408,
+   "ch": 732,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M64-photo-mya8df2i.jpg",
+     "w": 965,
+     "h": 1400
+    },
+    {
+     "f": "M64-photo-mya8dg8x.jpg",
+     "w": 1400,
+     "h": 933
+    }
+   ]
   }
  }
 }
