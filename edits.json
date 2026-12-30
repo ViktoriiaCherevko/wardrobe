@@ -2368,7 +2368,14 @@
    "style": [
     "Sporty",
     "Casual"
-   ]
+   ],
+   "img": "013-tile-mya63ww8.jpg",
+   "cut": "013-cut-mya63y7p.webp",
+   "cw": 446,
+   "ch": 744,
+   "hex": "#9B9B9B",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "017": {
    "name": "Pleated wide-leg trousers",
