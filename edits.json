@@ -4449,9 +4449,9 @@
    "photo": "Your photo"
   },
   "M54": {
-   "name": "Crop top",
-   "brand": "",
-   "cat": "Tops",
+   "name": "jogger",
+   "brand": "Under Armour",
+   "cat": "Bottoms",
    "type": "",
    "color": "Cream",
    "shade": "",
@@ -4470,20 +4470,13 @@
    "style": [],
    "custom": true,
    "added": "2026-12-30",
-   "img": "M54-tile-my9lrsxj.jpg",
-   "cut": "M54-cut-my9lruat.png",
-   "cw": 727,
-   "ch": 485,
+   "img": "M54-tile-mya52m0g.jpg",
+   "cut": "M54-cut-mya52nud.webp",
+   "cw": 262,
+   "ch": 727,
    "hex": "#EDE4D1",
    "nophoto": false,
-   "photo": "Your photo",
-   "more": [
-    {
-     "f": "M54-photo-my9ls7un.jpg",
-     "w": 876,
-     "h": 1048
-    }
-   ]
+   "photo": "Your photo"
   },
   "M55": {
    "name": "Puffer jacket",
