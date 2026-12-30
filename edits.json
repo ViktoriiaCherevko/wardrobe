@@ -4763,6 +4763,36 @@
      "h": 1200
     }
    ]
+  },
+  "M59": {
+   "name": "dress",
+   "brand": "",
+   "cat": "Dresses",
+   "type": "",
+   "color": "Khaki",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M59",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M59-tile-mya7i92k.jpg",
+   "cut": "M59-cut-mya7iaq6.webp",
+   "cw": 559,
+   "ch": 703,
+   "hex": "#77754F",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
