@@ -4793,6 +4793,36 @@
    "hex": "#77754F",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M60": {
+   "name": "ski pants",
+   "brand": "WindRiver",
+   "cat": "Bottoms",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M60",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M60-tile-mya7mifd.jpg",
+   "cut": "M60-cut-mya7mjqh.webp",
+   "cw": 263,
+   "ch": 741,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
