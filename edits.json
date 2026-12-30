@@ -4172,6 +4172,28 @@
      "h": 1254
     }
    ]
+  },
+  "041": {
+   "name": "Double-breasted houndstooth blazer",
+   "brand": "Zara",
+   "cat": "Outerwear",
+   "type": "Blazer",
+   "color": "Green",
+   "shade": "green and white",
+   "size": "",
+   "details": "Peak lapels, four buttons, flap pockets",
+   "note": "",
+   "link": "",
+   "id": "041",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Fall"
+   ],
+   "style": [
+    "Office",
+    "Preppy"
+   ]
   }
  }
 }
