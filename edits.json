@@ -4040,16 +4040,16 @@
    "photo": "Your photo"
   },
   "M43": {
-   "name": "top",
-   "brand": "",
+   "name": "Sculpt Knit Greek Tank",
+   "brand": "aritzia",
    "cat": "Tops",
    "type": "",
-   "color": "Black",
+   "color": "Beige",
    "shade": "",
    "size": "",
    "details": "",
    "note": "",
-   "link": "",
+   "link": "https://www.aritzia.com/en/product/sculpt-knit-greek-tank/106685127.html?color=4322",
    "id": "M43",
    "ask": "",
    "season": [
@@ -4065,7 +4065,7 @@
    "cut": "M43-cut-my9jm3te.webp",
    "cw": 538,
    "ch": 649,
-   "hex": "#1F1F20",
+   "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
   }
