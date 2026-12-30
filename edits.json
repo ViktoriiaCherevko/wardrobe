@@ -4017,6 +4017,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M42": {
+   "name": "Ugg LOWMEL",
+   "brand": "UGG",
+   "cat": "Tops",
+   "type": "",
+   "color": "Beige",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.brownsshoes.com/products/ugg-lowmel-sand-women?utm_source=google&utm_medium=cpc&gad_source=1&gad_campaignid=21806565055&gbraid=0AAAAADifod-FDfOteOAPo34EjIOyyjgVf&gclid=CjwKCAiA0c3ZBhAoEiwAYgvBUx8Ua5q4N1babx5vPVFF-V40treXlAsOQj2V8sFvrNmoZl8LSZTJjRoCwkkQAvD_BwE",
+   "id": "M42",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M42-tile-my9jgpcx.jpg",
+   "cut": "M42-cut-my9jgqxq.png",
+   "cw": 535,
+   "ch": 305,
+   "hex": "#D2BC9E",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
