@@ -2524,7 +2524,14 @@
    "style": [
     "Romantic",
     "Dressy"
-   ]
+   ],
+   "img": "052-tile-mya6fc9h.jpg",
+   "cut": "052-cut-mya6fdh3.webp",
+   "cw": 496,
+   "ch": 720,
+   "hex": "#FBFAF7",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "048": {
    "name": "Chuck Taylor high-top sneakers",
