@@ -2333,7 +2333,14 @@
    "ch": 736,
    "hex": "#9CC4E4",
    "nophoto": false,
-   "photo": "Your photo"
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "012-photo-mya5z4ys.jpg",
+     "w": 600,
+     "h": 1400
+    }
+   ]
   },
   "013": {
    "name": "Wide-leg sweatpants with pleats",
