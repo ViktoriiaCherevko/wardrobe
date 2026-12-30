@@ -4135,6 +4135,43 @@
      "h": 1254
     }
    ]
+  },
+  "M46": {
+   "name": "jacket",
+   "brand": "",
+   "cat": "Outerwear",
+   "type": "",
+   "color": "White",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M46",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M46-tile-my9k97hs.jpg",
+   "cut": "M46-cut-my9k98rx.webp",
+   "cw": 729,
+   "ch": 737,
+   "hex": "#FBFAF7",
+   "nophoto": false,
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M46-photo-my9k99ri.jpg",
+     "w": 1254,
+     "h": 1254
+    }
+   ]
   }
  }
 }
