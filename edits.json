@@ -4966,6 +4966,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M66": {
+   "name": "HEATTECH Ultra Warm Crew Neck T-Shirt",
+   "brand": "uniqlo",
+   "cat": "Accessories",
+   "type": "",
+   "color": "Cream",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.uniqlo.com/ca/en/products/E478965-000/00?colorDisplayCode=01&sizeDisplayCode=003",
+   "id": "M66",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M66-tile-mya8ulf7.jpg",
+   "cut": "M66-cut-mya8umqq.webp",
+   "cw": 558,
+   "ch": 706,
+   "hex": "#EDE4D1",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
