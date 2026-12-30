@@ -1588,6 +1588,70 @@
      "z": 2
     }
    ]
+  },
+  "L17": {
+   "id": "L17",
+   "when": "Everyday",
+   "title": "Black top, barrel pants and ASICS sneakers",
+   "note": "Your combination from the photo by the race car, plus a blazer over the shoulders. The burgundy in the sneakers lifts the black-and-cream palette.",
+   "custom": false,
+   "added": "2026-12-26",
+   "items": [
+    {
+     "id": "018",
+     "slot": "bottom",
+     "cx": 540,
+     "cy": 1110,
+     "fw": 417,
+     "fh": 960,
+     "z": 1
+    },
+    {
+     "id": "058",
+     "slot": "top",
+     "cx": 967,
+     "cy": 371,
+     "fw": 292,
+     "fh": 580,
+     "z": 3
+    },
+    {
+     "id": "057",
+     "slot": "shoes",
+     "cx": 960,
+     "cy": 1410,
+     "fw": 330,
+     "fh": 147,
+     "z": 4
+    },
+    {
+     "id": "040",
+     "slot": "bag",
+     "cx": 985,
+     "cy": 1010,
+     "fw": 300,
+     "fh": 220,
+     "z": 4
+    },
+    {
+     "id": "038",
+     "slot": "acc2",
+     "cx": 1020,
+     "cy": 760,
+     "fw": 230,
+     "fh": 97,
+     "z": 5
+    },
+    {
+     "id": "M58",
+     "slot": "layer",
+     "cx": 476,
+     "cy": 427,
+     "fw": 830,
+     "fh": 739,
+     "z": 3
+    }
+   ]
   }
  },
  "items": {
