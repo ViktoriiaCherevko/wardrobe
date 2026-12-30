@@ -4662,6 +4662,36 @@
      "h": 1400
     }
    ]
+  },
+  "M58": {
+   "name": "POLKA DOT JACKET",
+   "brand": "zara",
+   "cat": "Outerwear",
+   "type": "",
+   "color": "White",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.zara.com/es/en/dot-jacket-p05247730.html?v1=561189003&amp;v2=2664773",
+   "id": "M58",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M58-tile-mya6wlx6.jpg",
+   "cut": "M58-cut-mya6wnbv.webp",
+   "cw": 737,
+   "ch": 656,
+   "hex": "#FBFAF7",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
