@@ -4249,6 +4249,36 @@
    "hex": "#27408B",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M48": {
+   "name": "Gloves",
+   "brand": "",
+   "cat": "Accessories",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M48",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M48-tile-my9kszqd.jpg",
+   "cut": "M48-cut-my9kt110.webp",
+   "cw": 436,
+   "ch": 722,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
