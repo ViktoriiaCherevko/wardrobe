@@ -4546,8 +4546,8 @@
    "photo": "Your photo"
   },
   "M57": {
-   "name": "Bra",
-   "brand": "Victoria Secrets",
+   "name": "assel Sparkle Peekaboo Plunge Demi Bra",
+   "brand": "victoria's secret",
    "cat": "Lingerie",
    "type": "",
    "color": "Black",
@@ -4555,7 +4555,7 @@
    "size": "",
    "details": "",
    "note": "",
-   "link": "https://www.victoriassecret.com/ca/vs/bras-catalog/1127594300?brand=vs&collectionId=360a698d-38eb-4e24-8eb0-dc19e332301e&filter=color:Black&limit=8&orderBy=REC&priceType=sale&productId=&size1=M+DD&size2=&stackId=22c4c048-1e1c-4315-8e6c-cfc5efc7ec2f&genericId=11275943&choice=76OF&product_position=3&stack_position=1&stack_count=1&dataSource=automated-collection&categorySix=vsfashionshow&categoryOne=New+Color",
+   "link": "https://www.victoriassecret.com/ca/vs/bras-catalog/1127594300?brand=vs&collectionId=d3e7e089-df7a-4ede-b010-9ade8510c818&filter=size%3AXL&limit=8&orderBy=REC&priceType=regular&productId=&size1=XL&size2=&stackId=22f879e0-66f8-4e83-b730-ab2b4d5098f8&genericId=11275943&choice=76OF&product_position=6&stack_position=1&stack_count=3&dataSource=automated-collection&categorySix=vsfashionshow&categoryOne=New+Color",
    "id": "M57",
    "ask": "",
    "season": [
@@ -4567,8 +4567,8 @@
    "style": [],
    "custom": true,
    "added": "2026-12-30",
-   "img": "M57-tile-my9ml76z.jpg",
-   "cut": "M57-cut-my9ml8qp.png",
+   "img": "M57-tile-mya59mkk.jpg",
+   "cut": "M57-cut-mya59nxz.webp",
    "cw": 717,
    "ch": 701,
    "hex": "#1F1F20",
