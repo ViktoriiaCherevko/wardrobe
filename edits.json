@@ -2327,10 +2327,10 @@
     "Sporty",
     "Casual"
    ],
-   "img": "012-tile-mya5x6bx.jpg",
-   "cut": "012-cut-mya5x7l1.webp",
-   "cw": 310,
-   "ch": 736,
+   "img": "012-tile-mya5zjqr.jpg",
+   "cut": "012-cut-mya5zks2.webp",
+   "cw": 316,
+   "ch": 742,
    "hex": "#9CC4E4",
    "nophoto": false,
    "photo": "Your photo",
@@ -2338,6 +2338,11 @@
     {
      "f": "012-photo-mya5z4ys.jpg",
      "w": 600,
+     "h": 1400
+    },
+    {
+     "f": "012-photo-mya5zlsa.jpg",
+     "w": 583,
      "h": 1400
     }
    ]
