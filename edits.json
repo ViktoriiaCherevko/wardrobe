@@ -4341,11 +4341,11 @@
    "photo": "Your photo"
   },
   "M51": {
-   "name": "Boots",
+   "name": "Jeans",
    "brand": "",
-   "cat": "Shoes",
+   "cat": "Bottoms",
    "type": "",
-   "color": "Brown",
+   "color": "Black",
    "shade": "",
    "size": "",
    "details": "",
@@ -4362,11 +4362,11 @@
    "style": [],
    "custom": true,
    "added": "2026-12-30",
-   "img": "M51-tile-my9l86bn.jpg",
-   "cut": "M51-cut-my9l87t2.png",
-   "cw": 425,
-   "ch": 575,
-   "hex": "#6E4F3A",
+   "img": "M51-tile-my9l9jws.jpg",
+   "cut": "M51-cut-my9l9l88.webp",
+   "cw": 301,
+   "ch": 737,
+   "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
   }
