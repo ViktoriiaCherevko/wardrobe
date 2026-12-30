@@ -4429,6 +4429,36 @@
    "hex": "#3F7A52",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M54": {
+   "name": "Crop top",
+   "brand": "",
+   "cat": "Tops",
+   "type": "",
+   "color": "Cream",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M54",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M54-tile-my9lrsxj.jpg",
+   "cut": "M54-cut-my9lruat.png",
+   "cw": 727,
+   "ch": 485,
+   "hex": "#EDE4D1",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
