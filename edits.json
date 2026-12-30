@@ -2372,7 +2372,14 @@
    "style": [
     "Office",
     "Minimal"
-   ]
+   ],
+   "img": "017-tile-mya5u2wf.jpg",
+   "cut": "017-cut-mya5u42c.webp",
+   "cw": 302,
+   "ch": 728,
+   "hex": "#9CC4E4",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "018": {
    "name": "Barrel pants",
