@@ -4279,6 +4279,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M49": {
+   "name": "Sports Leggings",
+   "brand": "",
+   "cat": "Bottoms",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M49",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M49-tile-my9ky2m5.jpg",
+   "cut": "M49-cut-my9ky3q7.webp",
+   "cw": 261,
+   "ch": 702,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
