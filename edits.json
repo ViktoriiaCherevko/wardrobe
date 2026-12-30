@@ -4399,6 +4399,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M53": {
+   "name": "puffer jacket",
+   "brand": "",
+   "cat": "Outerwear",
+   "type": "",
+   "color": "Green",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M53",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M53-tile-my9ldfp8.jpg",
+   "cut": "M53-cut-my9ldha7.png",
+   "cw": 510,
+   "ch": 760,
+   "hex": "#3F7A52",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
