@@ -4526,6 +4526,36 @@
    "hex": "#FBFAF7",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M57": {
+   "name": "Bra",
+   "brand": "Victoria Secrets",
+   "cat": "Lingerie",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M57",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M57-tile-my9max0p.jpg",
+   "cut": "M57-cut-my9maymo.png",
+   "cw": 586,
+   "ch": 505,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
