@@ -4864,6 +4864,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M63": {
+   "name": "Polka Dot Sheer See Through Mesh Top Long Sleeve",
+   "brand": "",
+   "cat": "Tops",
+   "type": "",
+   "color": "Cream",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M63",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M63-tile-mya8577q.jpg",
+   "cut": "M63-cut-mya858nt.webp",
+   "cw": 628,
+   "ch": 739,
+   "hex": "#EDE4D1",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
