@@ -4339,6 +4339,36 @@
    "hex": "#77754F",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M51": {
+   "name": "Boots",
+   "brand": "",
+   "cat": "Shoes",
+   "type": "",
+   "color": "Brown",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M51",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M51-tile-my9l86bn.jpg",
+   "cut": "M51-cut-my9l87t2.png",
+   "cw": 425,
+   "ch": 575,
+   "hex": "#6E4F3A",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
