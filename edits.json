@@ -4038,6 +4038,36 @@
    "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M43": {
+   "name": "top",
+   "brand": "",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M43",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M43-tile-my9jm2eb.jpg",
+   "cut": "M43-cut-my9jm3te.webp",
+   "cw": 538,
+   "ch": 649,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
