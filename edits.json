@@ -4098,6 +4098,43 @@
    "hex": "#EDE4D1",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M45": {
+   "name": "puffer",
+   "brand": "",
+   "cat": "Outerwear",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M45",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M45-tile-my9jztpz.jpg",
+   "cut": "M45-cut-my9jzuxx.webp",
+   "cw": 697,
+   "ch": 744,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M45-photo-my9jzvva.jpg",
+     "w": 1254,
+     "h": 1254
+    }
+   ]
   }
  }
 }
