@@ -4936,6 +4936,36 @@
      "h": 933
     }
    ]
+  },
+  "M65": {
+   "name": "Belt( white)",
+   "brand": "",
+   "cat": "Accessories",
+   "type": "Belt",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M65",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M65-tile-mya8h3uw.jpg",
+   "cut": "M65-cut-mya8h669.png",
+   "cw": 571,
+   "ch": 300,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
