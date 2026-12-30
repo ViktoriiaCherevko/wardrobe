@@ -4496,6 +4496,36 @@
    "hex": "#E8A7BC",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M56": {
+   "name": "Dress",
+   "brand": "",
+   "cat": "Dresses",
+   "type": "",
+   "color": "White",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M56",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M56-tile-my9m7g3n.jpg",
+   "cut": "M56-cut-my9m7hst.png",
+   "cw": 491,
+   "ch": 745,
+   "hex": "#FBFAF7",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
