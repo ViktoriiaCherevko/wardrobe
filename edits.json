@@ -4621,6 +4621,40 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "056": {
+   "name": "Floral midi dress",
+   "brand": "Zara",
+   "cat": "Dresses",
+   "type": "Dress",
+   "color": "Blue",
+   "shade": "navy with white flowers",
+   "size": "",
+   "details": "Thin straps, V-neck, gathered under the bust, back cut-out",
+   "note": "",
+   "link": "",
+   "id": "056",
+   "ask": "",
+   "season": [
+    "Summer"
+   ],
+   "style": [
+    "Romantic"
+   ],
+   "img": "056-tile-mya6llw5.jpg",
+   "cut": "056-cut-mya6lna2.webp",
+   "cw": 268,
+   "ch": 752,
+   "hex": "#27408B",
+   "nophoto": false,
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "056-photo-mya6locn.jpg",
+     "w": 664,
+     "h": 1400
+    }
+   ]
   }
  }
 }
