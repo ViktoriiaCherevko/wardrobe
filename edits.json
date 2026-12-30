@@ -4823,6 +4823,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M61": {
+   "name": "Women Boxy Crop Graphic Short Sleeve",
+   "brand": "UNDER ARMOUR",
+   "cat": "Tops",
+   "type": "",
+   "color": "White",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M61",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M61-tile-mya7tjwc.jpg",
+   "cut": "M61-cut-mya7tl78.webp",
+   "cw": 741,
+   "ch": 401,
+   "hex": "#FBFAF7",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
