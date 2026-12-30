@@ -4194,6 +4194,31 @@
     "Office",
     "Preppy"
    ]
+  },
+  "045": {
+   "name": "Oversized double-breasted blazer",
+   "brand": "Zara",
+   "cat": "Outerwear",
+   "type": "Blazer",
+   "color": "Black",
+   "shade": "black",
+   "size": "",
+   "details": "Peak lapels, flap pockets",
+   "note": "",
+   "link": "",
+   "id": "045",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [
+    "Office",
+    "Basics",
+    "Minimal"
+   ]
   }
  }
 }
