@@ -4219,6 +4219,36 @@
     "Basics",
     "Minimal"
    ]
+  },
+  "M47": {
+   "name": "shorts",
+   "brand": "Bershka",
+   "cat": "Bottoms",
+   "type": "",
+   "color": "Blue",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M47",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M47-tile-my9kjr22.jpg",
+   "cut": "M47-cut-my9kjsjv.webp",
+   "cw": 742,
+   "ch": 560,
+   "hex": "#27408B",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
