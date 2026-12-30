@@ -4458,7 +4458,14 @@
    "ch": 485,
    "hex": "#EDE4D1",
    "nophoto": false,
-   "photo": "Your photo"
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M54-photo-my9ls7un.jpg",
+     "w": 876,
+     "h": 1048
+    }
+   ]
   }
  }
 }
