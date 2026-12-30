@@ -4996,6 +4996,36 @@
    "hex": "#EDE4D1",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M67": {
+   "name": "HEATTECH Ultra Warm Leggings",
+   "brand": "uniqlo",
+   "cat": "Accessories",
+   "type": "",
+   "color": "Cream",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "https://www.uniqlo.com/ca/en/products/E480966-000/00?colorDisplayCode=01&sizeDisplayCode=003",
+   "id": "M67",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M67-tile-mya8vhnc.jpg",
+   "cut": "M67-cut-mya8viut.webp",
+   "cw": 228,
+   "ch": 668,
+   "hex": "#EDE4D1",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
