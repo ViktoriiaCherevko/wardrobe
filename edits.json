@@ -4466,6 +4466,36 @@
      "h": 1048
     }
    ]
+  },
+  "M55": {
+   "name": "Puffer jacket",
+   "brand": "",
+   "cat": "Outerwear",
+   "type": "",
+   "color": "Pink",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M55",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M55-tile-my9lvmnp.jpg",
+   "cut": "M55-cut-my9lvo5u.png",
+   "cw": 600,
+   "ch": 528,
+   "hex": "#E8A7BC",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
