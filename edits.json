@@ -4369,6 +4369,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M52": {
+   "name": "Belt",
+   "brand": "Jack&Jones",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M52",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M52-tile-my9lbm53.jpg",
+   "cut": "M52-cut-my9lbnmd.png",
+   "cw": 686,
+   "ch": 372,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
