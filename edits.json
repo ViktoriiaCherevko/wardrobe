@@ -2434,7 +2434,14 @@
    "style": [
     "Basics",
     "Casual"
-   ]
+   ],
+   "img": "034-tile-mya5ne2x.jpg",
+   "cut": "034-cut-mya5nfax.webp",
+   "cw": 295,
+   "ch": 741,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "053": {
    "name": "Linen palazzo pants",
