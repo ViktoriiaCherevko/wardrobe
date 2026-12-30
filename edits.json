@@ -1717,7 +1717,14 @@
    "style": [
     "Casual",
     "Preppy"
-   ]
+   ],
+   "img": "003-tile-mya6o0p8.jpg",
+   "cut": "003-cut-mya6o22i.webp",
+   "cw": 575,
+   "ch": 723,
+   "hex": "#9B9B9B",
+   "nophoto": false,
+   "photo": "Your photo"
   },
   "005": {
    "name": "Lace blouse with stand collar",
