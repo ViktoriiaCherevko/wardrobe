@@ -4068,6 +4068,36 @@
    "hex": "#D2BC9E",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M44": {
+   "name": "top",
+   "brand": "",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M44",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-30",
+   "img": "M44-tile-my9jr6zm.jpg",
+   "cut": "M44-cut-my9jr83r.webp",
+   "cw": 336,
+   "ch": 746,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
