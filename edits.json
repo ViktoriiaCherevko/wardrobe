@@ -4100,11 +4100,11 @@
    "photo": "Your photo"
   },
   "M45": {
-   "name": "puffer",
-   "brand": "",
+   "name": "puffer jacket",
+   "brand": "zara",
    "cat": "Outerwear",
    "type": "",
-   "color": "Black",
+   "color": "Cream",
    "shade": "",
    "size": "",
    "details": "",
@@ -4125,7 +4125,7 @@
    "cut": "M45-cut-my9jzuxx.webp",
    "cw": 697,
    "ch": 744,
-   "hex": "#1F1F20",
+   "hex": "#EDE4D1",
    "nophoto": false,
    "photo": "Your photo",
    "more": [
