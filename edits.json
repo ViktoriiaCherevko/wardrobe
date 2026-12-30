@@ -4691,7 +4691,14 @@
    "ch": 656,
    "hex": "#FBFAF7",
    "nophoto": false,
-   "photo": "Your photo"
+   "photo": "Your photo",
+   "more": [
+    {
+     "f": "M58-photo-mya6x39r.jpg",
+     "w": 1310,
+     "h": 1200
+    }
+   ]
   }
  }
 }
