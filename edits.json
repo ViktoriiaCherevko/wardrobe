@@ -5086,6 +5086,36 @@
    "hex": "#1F1F20",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M70": {
+   "name": "Shirt",
+   "brand": "Zara",
+   "cat": "Tops",
+   "type": "",
+   "color": "Beige",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M70",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-31",
+   "img": "M70-tile-mybpvtrn.jpg",
+   "cut": "M70-cut-mybpvva1.png",
+   "cw": 639,
+   "ch": 625,
+   "hex": "#D2BC9E",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
