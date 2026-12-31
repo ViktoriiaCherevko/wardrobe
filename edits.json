@@ -5026,6 +5026,36 @@
    "hex": "#EDE4D1",
    "nophoto": false,
    "photo": "Your photo"
+  },
+  "M68": {
+   "name": "Bodysuit",
+   "brand": "",
+   "cat": "Tops",
+   "type": "",
+   "color": "Black",
+   "shade": "",
+   "size": "",
+   "details": "",
+   "note": "",
+   "link": "",
+   "id": "M68",
+   "ask": "",
+   "season": [
+    "Spring",
+    "Summer",
+    "Fall",
+    "Winter"
+   ],
+   "style": [],
+   "custom": true,
+   "added": "2026-12-31",
+   "img": "M68-tile-mybpsygd.jpg",
+   "cut": "M68-cut-mybpszoi.png",
+   "cw": 427,
+   "ch": 745,
+   "hex": "#1F1F20",
+   "nophoto": false,
+   "photo": "Your photo"
   }
  }
 }
